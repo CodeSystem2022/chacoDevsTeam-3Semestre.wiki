@@ -8,7 +8,7 @@ Bienvenidos CHACO DEVS TEAM WIKI
 
 * JAVA
 
-1.Ejercicio primera semana projecto PC-MUNDO
+1. Ejercicio primera semana projecto PC-MUNDO
 
 * PYTHON
 
