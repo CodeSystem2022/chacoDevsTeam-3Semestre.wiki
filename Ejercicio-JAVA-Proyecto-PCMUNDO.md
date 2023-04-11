@@ -13,3 +13,5 @@ El método getter "getTipoEntrada()" devuelve el valor actual de la variable "ti
 El método getter "getMarca()" devuelve el valor actual de la variable "marca", mientras que el método setter "setMarca()" cambia el valor de la variable "marca" por el valor especificado en el argumento.
 
 El método "toString()" devuelve una cadena que representa el objeto "DispositivoEntrada" que contiene la información sobre el tipo de entrada y la marca del dispositivo en un formato legible.
+
+URL GIT:(https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/tree/main/JAVA/Leccion01/MundoPC/MundoPC/src/ar/com/system2023/mundopc)
