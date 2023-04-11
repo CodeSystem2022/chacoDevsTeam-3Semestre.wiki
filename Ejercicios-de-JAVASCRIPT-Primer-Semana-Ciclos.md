@@ -1,4 +1,5 @@
 **Index.html**
+
 Este código representa una página web HTML que contiene un título, dos párrafos, un encabezado h2 y un pie de página. Además, se carga un archivo de script JavaScript "01-01-EjerciciosJSPrimerSemana.js" en el encabezado de la página.
 
 En la sección head del código, se define un estilo CSS para el elemento "footer". El estilo establece que el elemento "footer" tenga posición fija en la parte inferior de la página, un fondo de color verde azulado, un ancho del 100% y una altura de 40 píxeles.
