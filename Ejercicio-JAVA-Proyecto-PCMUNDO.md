@@ -1,3 +1,7 @@
+CLASES:
+
+**DispositivoEntrada.java**
+
 Este código representa una clase Java llamada "DispositivoEntrada" que es parte del paquete "ar.com.system2023.mundopc". La clase tiene dos variables de instancia privadas, "tipoEntrada" y "marca", y un constructor que inicializa ambas variables.
 
 Además, la clase proporciona métodos getter y setter para acceder a las variables privadas y cambiar su valor. También tiene un método toString() que devuelve una cadena que representa el objeto "DispositivoEntrada".
