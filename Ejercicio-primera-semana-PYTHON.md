@@ -73,3 +73,5 @@ def __init__(self, mensaje):
 Definimos un constructor para la clase NumerosIgualesException que toma un parámetro llamado mensaje. El constructor asigna el valor de mensaje a un atributo de instancia de la clase llamado self.mensaje. Este atributo se utiliza más tarde para almacenar información sobre la excepción que se lanzó.
 
 En resumen, esta clase se utiliza para definir una excepción personalizada llamada NumerosIgualesException. Cuando se lanza esta excepción, se proporciona un mensaje que se almacena en un atributo de instancia de la excepción. Luego, este mensaje se puede utilizar para informar al usuario sobre lo que salió mal en el programa.
+
+URL GIT:(https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/tree/main/PYTHON/Leccion01)
