@@ -4,7 +4,7 @@ Bienvenidos CHACO DEVS TEAM WIKI
 
 * JAVASCRIPT
 
-1. Ejercicios primera semana Ciclos
+1. [Ejercicios primera semana Ciclos](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicios-de-JAVASCRIPT-Primer-Semana-Ciclos) 
 
 * JAVA
 
