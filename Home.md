@@ -12,4 +12,4 @@ Bienvenidos CHACO DEVS TEAM WIKI
 
 * PYTHON
 
-1. Ejercicio primera semana
+1. [Ejercicio primera semana](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-primera-semana-PYTHON)
