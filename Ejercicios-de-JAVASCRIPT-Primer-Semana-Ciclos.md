@@ -25,3 +25,5 @@ El segundo código muestra cómo contar la cantidad de números positivos, negat
 A continuación, se utiliza un bucle while para recorrer cada elemento del array. Dentro del bucle, se utiliza una estructura de control if-else para comprobar si el número actual es positivo, negativo o neutro. Si el número es positivo, se incrementa la variable "positivo" en 1. Si el número es negativo, se incrementa la variable "negativo" en 1. Si el número es cero, se incrementa la variable "neutro" en 1.
 
 Una vez que se ha recorrido todo el array, se imprime la cantidad de números positivos, negativos y neutros en la consola.
+
+URL GIT:(https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/tree/main/JAVASCRIPT/Leccion01)
