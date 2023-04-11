@@ -8,7 +8,7 @@ Bienvenidos CHACO DEVS TEAM WIKI
 
 * JAVA
 
-1. [Ejercicio primera semana projecto PC-MUNDO](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-JAVA-Proyecto-PCMUNDO)
+1. [Ejercicio primera semana proyecto PC-MUNDO](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-JAVA-Proyecto-PCMUNDO)
 
 * PYTHON
 
