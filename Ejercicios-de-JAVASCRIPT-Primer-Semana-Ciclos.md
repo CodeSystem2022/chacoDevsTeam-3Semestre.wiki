@@ -38,7 +38,7 @@ Este ejercicio utiliza un arreglo llamado numero1 que contiene algunos números 
 
 Este ejercicio utiliza un ciclo while para imprimir en la consola los números enteros del 1 al valor de la variable numero2. El ciclo while ejecuta su bloque de código mientras la variable g es menor o igual al valor de numero2. En cada iteración, el programa imprime el valor de g en la consola y luego incrementa g en 1.
 
-**EJERCICIO Contador con while:**
+**EJERCICIO Contador con while-Gutierrez Juana Natalia**
 
 Este ejercicio utiliza otro ciclo while para imprimir en la consola una secuencia de números enteros del 0 al 7. El ciclo while ejecuta su bloque de código mientras la variable conteo es menor o igual a 7. En cada iteración, el programa imprime en la consola el mensaje "conteo=" concatenado con el valor de conteo, y luego incrementa conteo en 1.
 
