@@ -85,4 +85,4 @@ Después del ciclo while, se imprime en la consola el mensaje "El programa ha fi
 En resumen, este bloque de código elevará al cuadrado cada número del array numeros y luego imprimirá en la consola un mensaje que indica el número y su cuadrado. Al final, se imprimirá en la consola un mensaje indicando que el programa ha terminado de recorrer el array.
 
 
-URL GIT:(https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/tree/main/JAVASCRIPT/Leccion01)
+URL GIT: https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/tree/main/JAVASCRIPT/Leccion01
