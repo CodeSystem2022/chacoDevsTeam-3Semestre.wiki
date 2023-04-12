@@ -61,16 +61,27 @@ _let cuadrado_
 Se declara una variable cuadrado sin valor inicial.
 
 _let i1 = 0_ Se inicializa la variable i1 con el valor de 0.
+
 _while(i1 < numeros.length_)
+
 Este es el inicio del ciclo while. Se repetirá mientras i1 sea menor al tamaño del array numeros.
+
 _cuadrado = Math.pow(numeros[i1], 2)_
+
 En cada iteración del ciclo while, se eleva al cuadrado el número del array en la posición i1 y se asigna el resultado a la variable cuadrado.
+
 _console.log(El número ${numeros[i1]} elevado al cuadrado es: ${cuadrado})_
+
 Dentro del ciclo while, se imprime en la consola un mensaje que indica el número del array en la posición i1 y su cuadrado.
+
 _i1++_
+
 n cada iteración del ciclo while, se incrementa el valor de i1 en 1.
+
 _console.log("El programa ha finalizado por haber recorrido todos los números del array")_
+
 Después del ciclo while, se imprime en la consola el mensaje "El programa ha finalizado por haber recorrido todos los números del array".
+
 En resumen, este bloque de código elevará al cuadrado cada número del array numeros y luego imprimirá en la consola un mensaje que indica el número y su cuadrado. Al final, se imprimirá en la consola un mensaje indicando que el programa ha terminado de recorrer el array.
 
 
