@@ -42,5 +42,36 @@ Este ejercicio utiliza un ciclo while para imprimir en la consola los números e
 
 Este ejercicio utiliza otro ciclo while para imprimir en la consola una secuencia de números enteros del 0 al 7. El ciclo while ejecuta su bloque de código mientras la variable conteo es menor o igual a 7. En cada iteración, el programa imprime en la consola el mensaje "conteo=" concatenado con el valor de conteo, y luego incrementa conteo en 1.
 
+**EJERCICIO Contador con while-Balbuena Nicolas**
+El primer bloque de código es un ciclo for que cuenta del número 1 hasta el 10. A continuación se describe cada línea de código:
+_for (let i = 1; i <= 10; i++) _
+Este es el inicio del ciclo for. Se inicializa la variable i con el valor de 1 y el ciclo se repetirá mientras i sea menor o igual a 10. En cada iteración, se incrementa el valor de i en 1.
+_console.log(i)_
+Dentro del ciclo for, se imprime en la consola el valor de i.
+En resumen, este bloque de código imprimirá los números del 1 al 10 en la consola.
+
+**EJERCICIO Contador con while-Ivan Matias**
+
+El segundo bloque de código es un ciclo while que eleva al cuadrado cada número en un array.
+
+_let numeros = [5, 10, 15, 20]_
+Se crea un array llamado numeros con los valores [5, 10, 15, 20].
+
+_let cuadrado_
+Se declara una variable cuadrado sin valor inicial.
+
+_let i1 = 0_ Se inicializa la variable i1 con el valor de 0.
+_while(i1 < numeros.length_)
+Este es el inicio del ciclo while. Se repetirá mientras i1 sea menor al tamaño del array numeros.
+_cuadrado = Math.pow(numeros[i1], 2)_
+En cada iteración del ciclo while, se eleva al cuadrado el número del array en la posición i1 y se asigna el resultado a la variable cuadrado.
+_console.log(El número ${numeros[i1]} elevado al cuadrado es: ${cuadrado})_
+Dentro del ciclo while, se imprime en la consola un mensaje que indica el número del array en la posición i1 y su cuadrado.
+_i1++_
+n cada iteración del ciclo while, se incrementa el valor de i1 en 1.
+_console.log("El programa ha finalizado por haber recorrido todos los números del array")_
+Después del ciclo while, se imprime en la consola el mensaje "El programa ha finalizado por haber recorrido todos los números del array".
+En resumen, este bloque de código elevará al cuadrado cada número del array numeros y luego imprimirá en la consola un mensaje que indica el número y su cuadrado. Al final, se imprimirá en la consola un mensaje indicando que el programa ha terminado de recorrer el array.
+
 
 URL GIT:(https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/tree/main/JAVASCRIPT/Leccion01)
