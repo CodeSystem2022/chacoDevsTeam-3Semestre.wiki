@@ -67,4 +67,4 @@ toString(): método público que devuelve una cadena que representa el objeto ac
 Herencia
 La clase Monitor no hereda de ninguna otra clase
 
-URL GIT:(https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/tree/main/JAVA/Leccion01/MundoPC/MundoPC/src/ar/com/system2023/mundopc)
+URL GIT: https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/tree/main/JAVA/Leccion01/MundoPC/MundoPC/src/ar/com/system2023/mundopc
