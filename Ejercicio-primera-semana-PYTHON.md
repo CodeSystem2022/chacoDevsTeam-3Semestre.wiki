@@ -1,3 +1,5 @@
+
+
 Este código en Python maneja la entrada de dos números, realiza una operación aritmética (división) y maneja excepciones en caso de errores.
 
 Aquí está la documentación del código:
