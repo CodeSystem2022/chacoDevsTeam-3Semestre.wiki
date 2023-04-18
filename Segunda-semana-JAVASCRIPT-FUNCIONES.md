@@ -14,3 +14,8 @@ Se utiliza la función "Array.isArray()" para comprobar si la variable "autos" e
 Se utiliza el operador "instanceof" para comprobar si la variable "autos" es una instancia de la clase "Array". Este operador también devuelve un valor booleano.
 
 En resumen, el código proporcionado demuestra cómo se puede crear y manipular arreglos en JavaScript, así como cómo se pueden utilizar funciones y operadores para comprobar si una variable es un arreglo.
+
+
+
+
+URL GIT: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/blob/main/JAVASCRIPT/TSLeccion02/02-03-arreglos.js
