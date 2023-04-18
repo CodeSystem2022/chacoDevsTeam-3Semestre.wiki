@@ -1,3 +1,7 @@
+<p align="center" width="100%">
+    <img width="10%" src="https://user-images.githubusercontent.com/70241433/232641212-badd6137-4ffe-4135-8e15-f29a619b83db.png"> 
+</p>
+
 **Index.html**
 
 Este código representa una página web HTML que contiene un título, dos párrafos, un encabezado h2 y un pie de página. Además, se carga un archivo de script JavaScript "01-01-EjerciciosJSPrimerSemana.js" en el encabezado de la página.
