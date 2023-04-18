@@ -8,6 +8,8 @@
 
 1. [Ejercicios primera semana Ciclos](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicios-de-JAVASCRIPT-Primer-Semana-Ciclos) 
 
+2.[Ejercicios segunda semana arreglos]
+
 * JAVA
 
 1. [Ejercicio primera semana proyecto PC-MUNDO](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-JAVA-Proyecto-PCMUNDO)
