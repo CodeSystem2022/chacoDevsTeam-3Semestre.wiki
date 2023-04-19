@@ -71,4 +71,58 @@ toString(): método público que devuelve una cadena que representa el objeto ac
 Herencia
 La clase Monitor no hereda de ninguna otra clase
 
+**Computadora.java**
+
+La documentación de la clase Computadora es la siguiente:
+
+Descripción
+La clase Computadora representa un sistema informático completo que consta de un monitor, un teclado y un ratón. La clase tiene un campo idComputadora que almacena un identificador único para cada computadora creada. También tiene un campo estático contadorComputadoras que lleva la cuenta del número de computadoras creadas.
+
+Constructores
+La clase Computadora tiene dos constructores:
+
+El constructor privado sin argumentos que se utiliza para asignar un valor al campo idComputadora y aumentar el valor de contadorComputadoras en uno.
+
+El constructor público que toma cuatro argumentos: nombre, monitor, teclado y ratón. Este constructor llama al constructor privado para asignar un valor al campo idComputadora y luego inicializa los campos de nombre, monitor, teclado y ratón con los valores proporcionados en los argumentos.
+
+Métodos
+La clase Computadora tiene varios métodos que permiten obtener y establecer los valores de los campos de la clase:
+
+getidComputadora(): devuelve el valor del campo idComputadora.
+getNombre(): devuelve el valor del campo nombre.
+setNombre(String nombre): establece el valor del campo nombre.
+getMonitor(): devuelve el objeto Monitor asociado a la computadora.
+setMonitor(Monitor monitor): establece el objeto Monitor asociado a la computadora.
+getTeclado(): devuelve el objeto Teclado asociado a la computadora.
+setTeclado(Teclado teclado): establece el objeto Teclado asociado a la computadora.
+getRaton(): devuelve el objeto Raton asociado a la computadora.
+setRaton(Raton raton): establece el objeto Raton asociado a la computadora.
+La clase también tiene un método toString() que devuelve una cadena que representa el objeto Computadora, incluyendo los valores de sus campos.
+
+**Orden.java**
+
+Este código define la clase Orden, que representa una orden de compra de computadoras. Tiene los siguientes atributos:
+
+idOrden: un entero que representa el identificador único de la orden.
+computadora: un arreglo de objetos de tipo Computadora que almacena las computadoras asociadas a la orden.
+contadorOrdenes: un entero que lleva la cuenta de la cantidad de órdenes creadas.
+MAX_COMPUTADORAS: un entero constante que representa la cantidad máxima de computadoras que se pueden agregar a una orden.
+contadorComputadora: un entero que lleva la cuenta de la cantidad de computadoras agregadas a la orden.
+Además, la clase tiene los siguientes métodos:
+
+Orden(): constructor vacío que inicializa el identificador único de la orden y el arreglo de computadoras con la cantidad máxima predefinida.
+agregarComputadora(Computadora computadora): método que agrega una nueva computadora al arreglo de computadoras de la orden, siempre y cuando no se haya superado la cantidad máxima permitida.
+mostrarOrden(): método que muestra por pantalla el identificador único de la orden y las computadoras asociadas a la orden, utilizando el método toString() de cada objeto Computadora.
+En resumen, la clase Orden permite crear una orden de compra de hasta un máximo de 10 computadoras, y permite agregar y mostrar las computadoras asociadas a la orden.
+
+**TestOrden.java**
+
+Este código define una clase TestOrden que se encarga de crear objetos de las clases Monitor, Raton, Teclado, Computadora y Orden, y mostrar información relacionada a las órdenes de compra de computadoras.
+
+La clase TestOrden cuenta con un método main que se encarga de instanciar dos objetos de la clase Monitor, dos objetos de la clase Raton, dos objetos de la clase Teclado, dos objetos de la clase Computadora, y un objeto de la clase Orden.
+
+Luego, agrega los objetos de computadora1 y computadora2 a la orden creada mediante el método agregarComputadora, y finalmente muestra la información de la orden mediante el método mostrarOrden.
+
+En resumen, este código es un ejemplo básico de cómo se pueden crear objetos de las clases relacionadas a la compra de computadoras y cómo agregarlos a una orden de compra.
+
 URL GIT: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVA/Leccion01/MundoPC/MundoPC/src/ar/com/system2023/mundopc
