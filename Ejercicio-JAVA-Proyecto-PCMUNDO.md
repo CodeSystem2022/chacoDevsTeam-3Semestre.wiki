@@ -62,6 +62,7 @@ Constructores
 Monitor(): constructor privado sin argumentos que se utiliza para inicializar el campo idMonitor. Este constructor es llamado por el constructor público Monitor(String marca, String tamaño) utilizando la llamada a this().
 
 Monitor(String marca, String tamaño): constructor público que toma dos argumentos de tipo String: marca y tamaño. El constructor utiliza el constructor privado Monitor() para inicializar el campo idMonitor y luego asigna los valores de marca y tamaño a los campos correspondientes.
+
 Métodos 
 
 getMarca(): método público que devuelve la marca del monitor.
