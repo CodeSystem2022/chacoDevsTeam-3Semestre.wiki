@@ -60,14 +60,21 @@ marca: campo privado de tipo String que almacena la marca del monitor.
 tamaño: campo privado de tipo String que almacena el tamaño del monitor.
 Constructores
 Monitor(): constructor privado sin argumentos que se utiliza para inicializar el campo idMonitor. Este constructor es llamado por el constructor público Monitor(String marca, String tamaño) utilizando la llamada a this().
+
 Monitor(String marca, String tamaño): constructor público que toma dos argumentos de tipo String: marca y tamaño. El constructor utiliza el constructor privado Monitor() para inicializar el campo idMonitor y luego asigna los valores de marca y tamaño a los campos correspondientes.
 Métodos
 getMarca(): método público que devuelve la marca del monitor.
+
 setMarca(String marca): método público que establece la marca del monitor a un valor dado.
+
 getTamaño(): método público que devuelve el tamaño del monitor.
+
 setTamaño(String tamaño): método público que establece el tamaño del monitor a un valor dado.
+
 getIdMonitor(): método público que devuelve el valor del campo idMonitor.
+
 toString(): método público que devuelve una cadena que representa el objeto actual en formato de cadena. La cadena contiene los valores de los campos contadorMonitor, idMonitor, marca y tamaño.
+
 Herencia
 La clase Monitor no hereda de ninguna otra clase
 
@@ -113,9 +120,13 @@ La clase también tiene un método toString() que devuelve una cadena que repres
 Este código define la clase Orden, que representa una orden de compra de computadoras. Tiene los siguientes atributos:
 
 idOrden: un entero que representa el identificador único de la orden.
+
 computadora: un arreglo de objetos de tipo Computadora que almacena las computadoras asociadas a la orden.
+
 contadorOrdenes: un entero que lleva la cuenta de la cantidad de órdenes creadas.
+
 MAX_COMPUTADORAS: un entero constante que representa la cantidad máxima de computadoras que se pueden agregar a una orden.
+
 contadorComputadora: un entero que lleva la cuenta de la cantidad de computadoras agregadas a la orden.
 Además, la clase tiene los siguientes métodos:
 
