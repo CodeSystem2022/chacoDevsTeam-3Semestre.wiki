@@ -89,14 +89,23 @@ Métodos
 La clase Computadora tiene varios métodos que permiten obtener y establecer los valores de los campos de la clase:
 
 getidComputadora(): devuelve el valor del campo idComputadora.
+
 getNombre(): devuelve el valor del campo nombre.
+
 setNombre(String nombre): establece el valor del campo nombre.
+
 getMonitor(): devuelve el objeto Monitor asociado a la computadora.
+
 setMonitor(Monitor monitor): establece el objeto Monitor asociado a la computadora.
+
 getTeclado(): devuelve el objeto Teclado asociado a la computadora.
+
 setTeclado(Teclado teclado): establece el objeto Teclado asociado a la computadora.
+
 getRaton(): devuelve el objeto Raton asociado a la computadora.
+
 setRaton(Raton raton): establece el objeto Raton asociado a la computadora.
+
 La clase también tiene un método toString() que devuelve una cadena que representa el objeto Computadora, incluyendo los valores de sus campos.
 
 **Orden.java**
@@ -111,8 +120,11 @@ contadorComputadora: un entero que lleva la cuenta de la cantidad de computadora
 Además, la clase tiene los siguientes métodos:
 
 Orden(): constructor vacío que inicializa el identificador único de la orden y el arreglo de computadoras con la cantidad máxima predefinida.
+
 agregarComputadora(Computadora computadora): método que agrega una nueva computadora al arreglo de computadoras de la orden, siempre y cuando no se haya superado la cantidad máxima permitida.
+
 mostrarOrden(): método que muestra por pantalla el identificador único de la orden y las computadoras asociadas a la orden, utilizando el método toString() de cada objeto Computadora.
+
 En resumen, la clase Orden permite crear una orden de compra de hasta un máximo de 10 computadoras, y permite agregar y mostrar las computadoras asociadas a la orden.
 
 **TestOrden.java**
