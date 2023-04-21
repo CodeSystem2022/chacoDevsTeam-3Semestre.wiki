@@ -121,8 +121,10 @@ La clase también tiene un método toString() que devuelve una cadena que repres
 
 ## **Orden.java**
 
+### Descripción
 Este código define la clase Orden, que representa una orden de compra de computadoras. Tiene los siguientes atributos:
 
+### Campos
 idOrden: un entero que representa el identificador único de la orden.
 
 computadora: un arreglo de objetos de tipo Computadora que almacena las computadoras asociadas a la orden.
@@ -134,6 +136,7 @@ MAX_COMPUTADORAS: un entero constante que representa la cantidad máxima de comp
 contadorComputadora: un entero que lleva la cuenta de la cantidad de computadoras agregadas a la orden.
 Además, la clase tiene los siguientes métodos:
 
+### Métodos
 Orden(): constructor vacío que inicializa el identificador único de la orden y el arreglo de computadoras con la cantidad máxima predefinida.
 
 agregarComputadora(Computadora computadora): método que agrega una nueva computadora al arreglo de computadoras de la orden, siempre y cuando no se haya superado la cantidad máxima permitida.
