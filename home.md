@@ -17,3 +17,4 @@
 * PYTHON
 
 1. [Ejercicio primera semana-Manejo de Excepciones](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-primera-semana-PYTHON)
+2. [Ejercicio segunda semana-Manejo de Archivos]
