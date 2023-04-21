@@ -8,7 +8,7 @@ Este código en Python maneja la entrada de dos números, realiza una operación
 
 Aquí está la documentación del código:
 
-**Clase manejo_excepciones.py**
+## **Clase manejo_excepciones.py**
 
 from NumerosIgualesException import NumerosIgualesException
 
