@@ -4,7 +4,7 @@
 
 # Archivos
 
-**Clase manejo_archivos.py**
+### **Clase manejo_archivos.py**
 
 El código proporcionado muestra cómo abrir, escribir y cerrar un archivo en Python. Aquí está la documentación para cada línea del código:
 
@@ -26,7 +26,7 @@ Dentro del bloque "finally", se utiliza la función "close()" en el objeto "arch
 
 En resumen, el código proporcionado muestra cómo abrir, escribir y cerrar un archivo en Python utilizando la función "open()" y la función "write()". Además, se manejan las excepciones con un bloque "try-except-finally" para asegurarse de que el archivo se cierre correctamente incluso si se produce una excepción.
 
-**Clase leer_archivos.py**
+### **Clase leer_archivos.py**
 
 El código proporcionado muestra cómo abrir y leer un archivo en Python utilizando la función "open()" y la función "readline()". Aquí está la documentación para cada línea del código:
 
@@ -42,7 +42,7 @@ El programa finaliza.
 
 En resumen, el código proporcionado muestra cómo abrir y leer un archivo en modo de lectura en Python utilizando la función "open()" y la función "readline()". La opción "encoding" se utiliza para especificar la codificación del archivo y se imprime una línea del archivo utilizando la función "readline()".
 
-**Clase archivos_con_with.py**
+### **Clase archivos_con_with.py**
 
 El código proporcionado muestra cómo usar el manejo de contexto en Python para abrir y leer un archivo. Aquí está la documentación para cada línea del código:
 
@@ -60,7 +60,7 @@ Se utiliza la función "read()" en el objeto "archivo" para leer el contenido de
 
 En resumen, el código proporcionado muestra cómo abrir y leer un archivo usando el manejo de contexto en Python utilizando la sintaxis "with". El manejo de contexto simplifica el manejo de archivos, ya que se encarga automáticamente de abrir y cerrar el archivo. La clase "ManejoArchivos" implementa los métodos "enter" y "exit" para el manejo de contexto.
 
-**ManejoArchivos.py**
+### **ManejoArchivos.py**
 
 Este es un ejemplo de una clase en Python llamada "ManejoArchivos" que implementa los métodos de contexto "enter" y "exit". El método "init" se utiliza para inicializar la clase y tomar el nombre del archivo que se va a manipular.
 
