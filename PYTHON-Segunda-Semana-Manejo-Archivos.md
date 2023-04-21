@@ -4,6 +4,8 @@
 
 # Archivos
 
+**Clase manejo_archivos.py**
+
 El código proporcionado muestra cómo abrir, escribir y cerrar un archivo en Python. Aquí está la documentación para cada línea del código:
 
 Se utiliza un comentario de línea para indicar que se está declarando una variable.
