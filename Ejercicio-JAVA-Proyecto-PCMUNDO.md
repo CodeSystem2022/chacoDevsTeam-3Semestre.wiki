@@ -119,7 +119,7 @@ setRaton(Raton raton): establece el objeto Raton asociado a la computadora.
 
 La clase también tiene un método toString() que devuelve una cadena que representa el objeto Computadora, incluyendo los valores de sus campos.
 
-**Orden.java**
+# **Orden.java**
 
 Este código define la clase Orden, que representa una orden de compra de computadoras. Tiene los siguientes atributos:
 
