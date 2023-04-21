@@ -69,3 +69,5 @@ El método "enter" se utiliza para obtener el recurso del archivo y asegurarse d
 El método "exit" se utiliza para cerrar el recurso del archivo y liberar cualquier recurso que se haya utilizado en el proceso de manejo de archivos. Este método se llama automáticamente al salir del contexto "with", y se asegura de cerrar el archivo correctamente. Si se produjo alguna excepción, se captura y se maneja adecuadamente antes de cerrar el archivo.
 
 En resumen, la clase "ManejoArchivos" proporciona una forma segura y eficiente de manejar archivos en Python, utilizando el protocolo de contexto "with".
+
+GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/PYTHON/Archivos/Leccion02
