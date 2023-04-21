@@ -4,16 +4,16 @@
 
 # Tercer Semestre
 
-* JAVASCRIPT
+## * JAVASCRIPT
 
 1. [Ejercicios primera semana Ciclos](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicios-de-JAVASCRIPT-Primer-Semana-Ciclos) 
  2. [Ejercicios segunda semana arreglos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Segunda-semana-JAVASCRIPT-Arreglos)
 
-* JAVA
+## * JAVA
 
 1. [Ejercicio primera semana proyecto PC-MUNDO](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-JAVA-Proyecto-PCMUNDO)
 
-* PYTHON
+## * PYTHON
 
 1. [Ejercicio primera semana-Manejo de Excepciones](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-primera-semana-PYTHON)
 2. [Ejercicio segunda semana-Manejo de Archivos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/PYTHON-Segunda-Semana-Manejo-Archivos)
