@@ -102,5 +102,16 @@ La última línea del ciclo do-while es una declaración de condición. La estru
 
 En resumen, el código imprimirá un mensaje en la consola que muestra el valor actual de count una vez y luego terminará sin ejecutar el bloque de código nuevamente.
 
+### **9-EJERCICIO FOR, Gutierrez Juan Carlos
+
+Este código es un pequeño programa de JavaScript que calcula la nota final de un estudiante y determina si aprobó o reprobó. A continuación, se detalla lo que hace cada parte del código:
+
+La primera línea imprime en la consola el mensaje "Ejercicio De Juan Carlos Gutierrez" para indicar que se trata de un ejercicio realizado por alguien llamado Juan Carlos Gutiérrez.
+En la segunda línea, se declara una constante llamada arregloNotasAlumno que contiene las notas del estudiante, en este caso 5, 6 y 7.
+En la tercera línea, se inicializa una variable llamada notas en 0, que se utilizará para almacenar la suma de todas las notas del estudiante.
+A continuación, se utiliza un bucle for para recorrer todas las notas del arreglo. En cada iteración, se suma la nota actual a la variable notas.
+Después del bucle for, se divide el valor de la variable notas entre la cantidad de notas en el arreglo arregloNotasAlumno para calcular la nota final. Este valor se almacena en la variable notaFinal.
+Por último, se utiliza una estructura condicional if...else para comprobar si la nota final es mayor o igual a 6. Si es así, se imprime en la consola un mensaje indicando que el estudiante aprobó y se muestra la nota final. Si no, se imprime un mensaje indicando que el estudiante reprobó y se muestra la nota final.
+
 
 URL GIT: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVASCRIPT/TSLeccion01
