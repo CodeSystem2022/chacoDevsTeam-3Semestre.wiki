@@ -1,5 +1,5 @@
 <p align="center" width="100%">
-    <img width="66%" src="https://user-images.githubusercontent.com/70241433/232639040-e612842b-8f49-4208-a575-4880aa5cf110.jpeg"> 
+    <img width="66%" src="https://user-images.githubusercontent.com/70241433/233534616-873763cc-bc7f-4754-8f1d-bd36979f60ce.gif"> 
 </p>
 
 # Tercer Semestre
