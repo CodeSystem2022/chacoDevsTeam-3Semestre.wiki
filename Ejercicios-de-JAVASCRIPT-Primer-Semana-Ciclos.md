@@ -88,5 +88,19 @@ Después del ciclo while, se imprime en la consola el mensaje "El programa ha fi
 
 En resumen, este bloque de código elevará al cuadrado cada número del array numeros y luego imprimirá en la consola un mensaje que indica el número y su cuadrado. Al final, se imprimirá en la consola un mensaje indicando que el programa ha terminado de recorrer el array.
 
+## **Ejercicio Do While, Valdez Carlos Federico**
+
+El código proporcionado es un ejemplo de un ciclo do-while en JavaScript. Este tipo de ciclo ejecuta un bloque de código al menos una vez y luego evalúa una condición para determinar si se debe seguir repitiendo el bloque.
+
+La primera línea declara una variable llamada count e inicializa su valor en cero. Esta variable se utiliza para realizar un seguimiento del número actual de la estructura de control.
+
+La segunda línea declara una variable llamada limite e inicializa su valor en 7. Esta variable se utiliza como la condición de finalización para la estructura de control do-while.
+
+La estructura de control do-while se inicia en la línea 3 y se ejecuta al menos una vez. El bloque de código dentro del ciclo comienza en la línea 4 y se ejecuta una vez durante la primera iteración del ciclo. Dentro de este bloque, la variable count se incrementa en uno utilizando el operador de incremento ++. Luego, se imprime un mensaje en la consola que muestra el valor actual de count.
+
+La última línea del ciclo do-while es una declaración de condición. La estructura de control repetirá el bloque de código dentro del ciclo siempre y cuando la variable limite sea menor que 7. En este caso, limite se inicializó con un valor de 7, por lo que la condición nunca será verdadera. Como resultado, el ciclo do-while se ejecutará solo una vez antes de salir.
+
+En resumen, el código imprimirá un mensaje en la consola que muestra el valor actual de count una vez y luego terminará sin ejecutar el bloque de código nuevamente.
+
 
 URL GIT: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVASCRIPT/TSLeccion01
