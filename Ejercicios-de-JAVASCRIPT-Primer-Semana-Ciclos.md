@@ -18,7 +18,7 @@ En resumen, este código representa una página web simple con algunos elementos
 
 **Script js 01-01-EjerciciosJSPrimerSemana.js**
 
-### **EJERCICIO FACTORIAL-Espinola Renzo**
+### **1-EJERCICIO FACTORIAL-Espinola Renzo**
 
 El primer código muestra un ejemplo de cómo se puede calcular el factorial de un número utilizando un bucle for en JavaScript. El programa comienza definiendo una variable llamada "factorial" y otra variable llamada "numero" con el valor de 4. También se define una variable "x" para almacenar el resultado.
 
@@ -26,7 +26,7 @@ A continuación, se realiza una verificación para asegurarse de que el valor de
 
 Dentro del bucle for, se inicializa la variable "i" con el valor de 1 y se establece una condición para que el bucle se ejecute mientras "i" sea menor o igual a "numero". En cada iteración del bucle, se multiplica el valor actual de "factorial" por "i" y se almacena el resultado en "factorial". Una vez que se ha completado el bucle for, se imprime el resultado del cálculo en la consola y se asigna a la variable "x".
 
-### **EJERCICIO Determinar Neutro, positivo y negativo de una serie de numeros-Gimenez Rios Tatiana**
+### **2-EJERCICIO Determinar Neutro, positivo y negativo de una serie de numeros-Gimenez Rios Tatiana**
 
 El segundo código muestra cómo contar la cantidad de números positivos, negativos y neutros en un array utilizando un bucle while en JavaScript. El programa comienza definiendo cinco variables: "negativo", "positivo" y "neutro" con un valor inicial de cero, y "i" y "num" que son el índice y el array, respectivamente.
 
@@ -34,19 +34,19 @@ A continuación, se utiliza un bucle while para recorrer cada elemento del array
 
 Una vez que se ha recorrido todo el array, se imprime la cantidad de números positivos, negativos y neutros en la consola.
 
-### **EJERCICIO Determinar múltiplos de 2 de una serie de numeros-Gutierrez Alejo**
+### **3-EJERCICIO Determinar múltiplos de 2 de una serie de numeros-Gutierrez Alejo**
 
 Este ejercicio utiliza un arreglo llamado numero1 que contiene algunos números enteros. El programa utiliza un ciclo do-while para iterar sobre los elementos del arreglo y verificar si cada número es un múltiplo de 2 o no. Si es un múltiplo de 2, se imprime en la consola el mensaje "Es multiplo"; de lo contrario, se imprime el mensaje "No es multiplo". La variable contador se utiliza como contador del ciclo, y se incrementa en cada iteración hasta que se recorren todos los elementos del arreglo.
 
-### **EJERCICIO Mostrar los numeros anteriores a un numero dado-Gutierrez Agustin**
+### **4-EJERCICIO Mostrar los numeros anteriores a un numero dado-Gutierrez Agustin**
 
 Este ejercicio utiliza un ciclo while para imprimir en la consola los números enteros del 1 al valor de la variable numero2. El ciclo while ejecuta su bloque de código mientras la variable g es menor o igual al valor de numero2. En cada iteración, el programa imprime el valor de g en la consola y luego incrementa g en 1.
 
-### **EJERCICIO Contador con while-Gutierrez Juana Natalia**
+### **5-EJERCICIO Contador con while-Gutierrez Juana Natalia**
 
 Este ejercicio utiliza otro ciclo while para imprimir en la consola una secuencia de números enteros del 0 al 7. El ciclo while ejecuta su bloque de código mientras la variable conteo es menor o igual a 7. En cada iteración, el programa imprime en la consola el mensaje "conteo=" concatenado con el valor de conteo, y luego incrementa conteo en 1.
 
-### **EJERCICIO Contador con while-Balbuena Nicolas**
+### **6-EJERCICIO Contador con while-Balbuena Nicolas**
 El primer bloque de código es un ciclo for que cuenta del número 1 hasta el 10. A continuación se describe cada línea de código:
 _for (let i = 1; i <= 10; i++) _
 Este es el inicio del ciclo for. Se inicializa la variable i con el valor de 1 y el ciclo se repetirá mientras i sea menor o igual a 10. En cada iteración, se incrementa el valor de i en 1.
@@ -54,7 +54,7 @@ _console.log(i)_
 Dentro del ciclo for, se imprime en la consola el valor de i.
 En resumen, este bloque de código imprimirá los números del 1 al 10 en la consola.
 
-### **EJERCICIO Contador con while-Ivan Matias**
+### **7-EJERCICIO Contador con while-Ivan Matias**
 
 El segundo bloque de código es un ciclo while que eleva al cuadrado cada número en un array.
 
@@ -88,7 +88,7 @@ Después del ciclo while, se imprime en la consola el mensaje "El programa ha fi
 
 En resumen, este bloque de código elevará al cuadrado cada número del array numeros y luego imprimirá en la consola un mensaje que indica el número y su cuadrado. Al final, se imprimirá en la consola un mensaje indicando que el programa ha terminado de recorrer el array.
 
-### **Ejercicio Do While, Valdez Carlos Federico**
+### **8-Ejercicio Do While, Valdez Carlos Federico**
 
 El código proporcionado es un ejemplo de un ciclo do-while en JavaScript. Este tipo de ciclo ejecuta un bloque de código al menos una vez y luego evalúa una condición para determinar si se debe seguir repitiendo el bloque.
 
