@@ -88,7 +88,7 @@ Después del ciclo while, se imprime en la consola el mensaje "El programa ha fi
 
 En resumen, este bloque de código elevará al cuadrado cada número del array numeros y luego imprimirá en la consola un mensaje que indica el número y su cuadrado. Al final, se imprimirá en la consola un mensaje indicando que el programa ha terminado de recorrer el array.
 
-## **Ejercicio Do While, Valdez Carlos Federico**
+### **Ejercicio Do While, Valdez Carlos Federico**
 
 El código proporcionado es un ejemplo de un ciclo do-while en JavaScript. Este tipo de ciclo ejecuta un bloque de código al menos una vez y luego evalúa una condición para determinar si se debe seguir repitiendo el bloque.
 
