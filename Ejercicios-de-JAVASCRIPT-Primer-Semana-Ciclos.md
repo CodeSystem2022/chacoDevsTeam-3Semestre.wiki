@@ -102,7 +102,7 @@ La última línea del ciclo do-while es una declaración de condición. La estru
 
 En resumen, el código imprimirá un mensaje en la consola que muestra el valor actual de count una vez y luego terminará sin ejecutar el bloque de código nuevamente.
 
-### **9-EJERCICIO FOR, Gutierrez Juan Carlos
+### **9-EJERCICIO FOR, Gutierrez Juan Carlos**
 
 Este código es un pequeño programa de JavaScript que calcula la nota final de un estudiante y determina si aprobó o reprobó. A continuación, se detalla lo que hace cada parte del código:
 
