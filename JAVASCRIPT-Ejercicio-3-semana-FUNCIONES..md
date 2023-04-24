@@ -1,7 +1,13 @@
+# FUNCIONES
+## **Balbuena, Fernando:**
+### Introducción a funciones.
 El código presentado muestra varios ejemplos prácticos de cómo trabajar con funciones en JavaScript. En el primer ejemplo, se define una función llamada miFuncion que toma dos argumentos y los suma. La función luego devuelve el resultado y se llama con diferentes argumentos para demostrar cómo se pueden pasar argumentos a una función y cómo se puede usar el valor devuelto por la función.
 
+### Palabra return.
 El segundo ejemplo presenta una función expresiva o anónima que se asigna a una variable llamada x. La función toma dos argumentos y los suma, y luego se llama con dos valores para demostrar cómo se pueden usar las funciones anónimas.
 
+## **Valladares, Juan Ignacio:**
+### Funciones de tipo self y invoking.
 El tercer ejemplo muestra cómo se pueden usar las funciones autoejecutables para ejecutar una función inmediatamente después de definirla. La función toma dos argumentos y los suma, y el resultado se muestra en la consola.
 
 El cuarto ejemplo presenta una función que tiene parámetros por defecto y muestra cómo se pueden usar los argumentos de función para trabajar con un número variable de argumentos. La función toma dos argumentos y devuelve la suma de esos dos valores, así como un tercer valor que se pasa como argumento adicional.
