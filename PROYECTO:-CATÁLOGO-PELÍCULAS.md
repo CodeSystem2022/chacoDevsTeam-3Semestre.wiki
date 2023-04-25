@@ -27,3 +27,22 @@ Decorador que convierte el método nombre en una propiedad. Esto permite acceder
 
 @nombre.setter
 Decorador que convierte el método nombre en un método setter para la propiedad nombre. Esto permite modificar el valor del atributo _nombre a través de la sintaxis de asignación a una propiedad.
+
+## Paquete servicio **(Valdez, Federico.)**
+### Atributos 
+ruta_archivo
+Atributo de clase que contiene la ruta del archivo donde se almacenarán las películas.
+
+### Métodos
+agregar_peliculas(cls, pelicula)
+Método de clase que recibe como parámetro un objeto de la clase Pelicula y lo agrega al archivo definido en el atributo ruta_archivo. El método utiliza un bloque with para abrir el archivo en modo de escritura y asegurarse de que se cierre automáticamente al salir del bloque.
+
+listar_peliculas(cls)
+Método de clase que lee el archivo definido en el atributo ruta_archivo y muestra por consola una lista de todas las películas almacenadas en él. El método utiliza un bloque with para abrir el archivo en modo de lectura y asegurarse de que se cierre automáticamente al salir del bloque.
+
+eliminar_peliculas(cls)
+Método de clase que elimina el archivo definido en el atributo ruta_archivo. Utiliza la función remove del módulo os para eliminar el archivo. Muestra por consola un mensaje indicando el nombre del archivo que ha sido eliminado.
+
+### Decoradores
+@classmethod
+Decorador que convierte los métodos agregar_peliculas, listar_peliculas y eliminar_peliculas en métodos de clase. Esto significa que estos métodos pueden ser invocados directamente desde la clase sin necesidad de instanciarla previamente. El primer parámetro de estos métodos (cls) hace referencia a la clase en sí misma.
