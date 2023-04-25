@@ -3,7 +3,7 @@
 </p>
 
 # Clases
-## Paquete dominio **(Espinola, Renzo)**
+## Paquete catalogo_peliculas.dominio.Pelicula.py **(Espinola, Renzo)**
 ### Métodos
 __init__(self, nombre)
 Método constructor de la clase. Recibe como parámetro el nombre de la película y lo asigna al atributo de instancia _nombre.
@@ -28,7 +28,7 @@ Decorador que convierte el método nombre en una propiedad. Esto permite acceder
 @nombre.setter
 Decorador que convierte el método nombre en un método setter para la propiedad nombre. Esto permite modificar el valor del atributo _nombre a través de la sintaxis de asignación a una propiedad.
 
-## Paquete servicio **(Valdez, Federico.)**
+## Paquete catalogo_peliculas.servicio.catalogo_peliculas.py **(Valdez, Federico.)**
 ### Atributos 
 ruta_archivo
 Atributo de clase que contiene la ruta del archivo donde se almacenarán las películas.
@@ -46,3 +46,65 @@ Método de clase que elimina el archivo definido en el atributo ruta_archivo. Ut
 ### Decoradores
 @classmethod
 Decorador que convierte los métodos agregar_peliculas, listar_peliculas y eliminar_peliculas en métodos de clase. Esto significa que estos métodos pueden ser invocados directamente desde la clase sin necesidad de instanciarla previamente. El primer parámetro de estos métodos (cls) hace referencia a la clase en sí misma.
+
+## Paquete catalogo_pelicula  (Gutierrez, Juan Carlos - Ivan, Matias.)
+### Clase test_catalogo_peliculas.py 
+Programa de gestión de películas
+Librerías importadas
+from dominio.Pelicula import Pelicula
+Importa la clase Pelicula desde el módulo dominio.Pelicula.
+
+from servicio.catalogo_peliculas import CatalogoPeliculas as cp
+Importa la clase CatalogoPeliculas desde el módulo servicio.catalogo_peliculas y le asigna el alias cp.
+
+Variables
+opcion
+Variable que contiene la opción elegida por el usuario en el menú. Inicialmente se inicializa con el valor None.
+
+Ciclo while
+while opcion != 4:
+Ciclo que se repite mientras la variable opcion sea diferente a 4.
+
+try:
+Bloque try que contiene el código que puede generar una excepción.
+
+print("Opciones: ")
+Muestra en consola el mensaje "Opciones: ".
+
+print("1. Agregar Pelicula")
+Muestra en consola el mensaje "1. Agregar Pelicula".
+
+print("2. Listar las peliculas")
+Muestra en consola el mensaje "2. Listar las peliculas".
+
+print("3. Eliminar catalogo de peliculas")
+Muestra en consola el mensaje "3. Eliminar catalogo de peliculas".
+
+print("4. Salir")
+Muestra en consola el mensaje "4. Salir".
+
+opcion = int(input("Digite una opcion del menu (1-4): "))
+Solicita al usuario que ingrese una opción del menú y almacena el valor en la variable opcion. La función input devuelve una cadena de texto que se convierte a entero utilizando la función int.
+
+if opcion == 1:
+Si la opción elegida por el usuario es 1, se solicita al usuario el nombre de la película, se crea un objeto de la clase Pelicula con el nombre ingresado y se agrega al catálogo de películas utilizando el método agregar_peliculas de la clase CatalogoPeliculas.
+
+elif opcion == 2:
+Si la opción elegida por el usuario es 2, se listan todas las películas almacenadas en el catálogo utilizando el método listar_peliculas de la clase CatalogoPeliculas.
+
+elif opcion == 3:
+Si la opción elegida por el usuario es 3, se elimina el archivo de almacenamiento de las películas utilizando el método eliminar_peliculas de la clase CatalogoPeliculas.
+
+except Exception as e:
+Bloque except que se ejecuta si se genera una excepción en el bloque try. La excepción se almacena en la variable e.
+
+print(f"Ocurrio un error de tipo: {e}")
+Muestra en consola un mensaje de error que indica el tipo de excepción que se ha producido.
+
+opcion = None
+Reinicializa la variable opcion con el valor None.
+
+else:
+Bloque else que se ejecuta si no se genera ninguna excepción en el bloque try.
+
+`print
