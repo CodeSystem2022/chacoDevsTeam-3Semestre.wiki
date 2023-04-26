@@ -13,6 +13,7 @@
 ## **JAVA**
 
 ### 1. [Ejercicio primera semana proyecto PC-MUNDO](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-JAVA-Proyecto-PCMUNDO)
+### 2. [Ejercicio segunda semana Bloque y muchos más](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-segunda-semana---Bloques-y-muchos-m%C3%A1s.)
 
 ## **PYTHON**
 
