@@ -2,6 +2,10 @@
     <img width="33%" src="https://user-images.githubusercontent.com/70241433/232641407-a9d5d1ae-b0e5-4708-b71c-63ad51ce4089.png"> 
 </p>
 
+# UML
+
+![Laboratorio final Catálogo de peliculas](https://user-images.githubusercontent.com/103543709/234451988-c14565bc-b4d4-42d3-9778-498cfc5267ca.png)
+
 # Clases
 ## Paquete catalogo_peliculas.dominio.Pelicula.py **(Espinola, Renzo)**
 ### Métodos
