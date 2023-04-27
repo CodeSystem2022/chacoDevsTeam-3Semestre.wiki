@@ -71,4 +71,4 @@ Después de crear los objetos, se imprime el valor de cada uno de ellos mediante
 
 En resumen, este programa crea dos objetos de la clase "Persona" y muestra su valor por consola.
 
-URL GIT: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-segunda-semana---Bloques-y-muchos-m%C3%A1s.
+URL GIT: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVA/Leccion02
