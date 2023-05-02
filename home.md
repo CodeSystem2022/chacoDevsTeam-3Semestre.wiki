@@ -6,18 +6,20 @@
 
 ## **JAVASCRIPT**
 
-### 1. [Ejercicios primera semana Ciclos](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicios-de-JAVASCRIPT-Primer-Semana-Ciclos) 
-### 2. [Ejercicios segunda semana arreglos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Segunda-semana-JAVASCRIPT-Arreglos)
-### 3. [Ejercicios tercera semana funciones](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/JAVASCRIPT-Ejercicio-3-semana-FUNCIONES.)
+### 1. [Ejercicios primera semana-Ciclos](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicios-de-JAVASCRIPT-Primer-Semana-Ciclos) 
+### 2. [Ejercicios segunda semana-Arreglos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Segunda-semana-JAVASCRIPT-Arreglos)
+### 3. [Ejercicios tercera semana-Funciones](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/JAVASCRIPT-Ejercicio-3-semana-FUNCIONES.)
+### 4. [Ejercicios cuarta semana-Objetos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/JAVASCRIPT-Ejercicio-4-semana-OBJETOS.)
 
 ## **JAVA**
 
-### 1. [Ejercicio primera semana proyecto PC-MUNDO](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-JAVA-Proyecto-PCMUNDO)
-### 2. [Ejercicio segunda semana Bloque y muchos más](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-segunda-semana---Bloques-y-muchos-m%C3%A1s.)
+### 1. [Ejercicios primera semana-Proyecto PC-MUNDO](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-JAVA-Proyecto-PCMUNDO)
+### 2. [Ejercicios segunda semana-Bloque y muchos más](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-segunda-semana---Bloques-y-muchos-m%C3%A1s.)
+### 3. [Ejercicios tercera semana-orEach, Autoboxing, Unboxing, Modificadores de acceso](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-tercera-semana---forEach,-Autoboxing,-Unboxing,-Modificadores-de-acceso)
 
 ## **PYTHON**
 
-### 1. [Ejercicio primera semana-Manejo de Excepciones](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-primera-semana-PYTHON)
-### 2. [Ejercicio segunda semana-Manejo de Archivos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/PYTHON-Segunda-Semana-Manejo-Archivos)
-### 3. [Ejercicio tercera semana-Proyecto catalogo pelicula](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/PROYECTO:-CAT%C3%81LOGO-PEL%C3%8DCULAS)
-### 4. [Ejercicio cuarta semana- Postgresql y Python](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Postgresql-y-Python)
+### 1. [Ejercicios primera semana-Manejo de Excepciones](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-primera-semana-PYTHON)
+### 2. [Ejercicios segunda semana-Manejo de Archivos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/PYTHON-Segunda-Semana-Manejo-Archivos)
+### 3. [Ejercicios tercera semana-Proyecto catalogo pelicula](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/PROYECTO:-CAT%C3%81LOGO-PEL%C3%8DCULAS)
+### 4. [Ejercicios cuarta semana-Postgresql y Python](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Postgresql-y-Python)
