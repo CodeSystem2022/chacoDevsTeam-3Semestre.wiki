@@ -30,4 +30,4 @@ database: el nombre de la base de datos a la que se desea conectarse. En este ca
 
 9. conexion.close(): cierra la conexión a la base de datos para liberar los recursos asociados a ella.
 
-## En resumen, este código se conecta a una base de datos PostgreSQL, ejecuta una consulta SELECT para recuperar todos los registros de la tabla "persona" y los muestra en pantalla. Es importante destacar que, para que este código funcione, se requiere que haya una base de datos PostgreSQL en ejecución y que contenga una tabla "persona" con registros.
+En resumen, este código se conecta a una base de datos PostgreSQL, ejecuta una consulta SELECT para recuperar todos los registros de la tabla "persona" y los muestra en pantalla. Es importante destacar que, para que este código funcione, se requiere que haya una base de datos PostgreSQL en ejecución y que contenga una tabla "persona" con registros.
