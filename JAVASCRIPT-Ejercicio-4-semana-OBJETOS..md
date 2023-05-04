@@ -22,7 +22,7 @@ El código presentado es una mezcla de conceptos básicos de JavaScript relacion
 
 En resumen, este código es un ejemplo básico de cómo trabajar con variables, objetos y métodos en JavaScript.
 
-##index.html
+## index.html
 
 Aquí hay una explicación detallada de cada línea del código:
 
