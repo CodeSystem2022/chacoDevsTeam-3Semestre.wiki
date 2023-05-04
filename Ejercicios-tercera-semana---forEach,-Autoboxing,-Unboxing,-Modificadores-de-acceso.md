@@ -69,6 +69,7 @@ En resumen, este código muestra cómo se pueden utilizar las clases envolventes
 **2. metodoProtected()**: método de acceso protegido que imprime un mensaje por consola.
 
 ### **Clase Clase2**
+#### **Espinola, Renzo**
 
 La clase Clase2 es una clase pública que pertenece al paquete paquete1. Esta clase tiene un atributo de acceso por defecto llamado atributoDefault, un constructor público y un método de acceso por defecto llamado metodoDefault.
 
