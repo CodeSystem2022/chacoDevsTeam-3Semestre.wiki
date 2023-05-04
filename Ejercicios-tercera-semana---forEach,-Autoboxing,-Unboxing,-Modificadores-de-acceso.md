@@ -132,4 +132,25 @@ La clase Clase3 se encuentra en el paquete paquete2 y extiende la clase Clase1 d
 
 ##### **Métodos**: no tiene ningún método adicional.
 
+### **Clase: Clase4**
+#### **Valladares, Juan Ignacio**
+
+##### **Atributos**:
+
+**1. atributoPrivate**: un atributo de tipo String que es privado y solo puede ser accedido mediante los métodos de la clase.
+
+##### **Constructores**:
+
+**1. Clase4()**: un constructor privado sin argumentos que imprime un mensaje por consola. Este constructor se llama dentro del constructor público Clase4(String argumento).
+
+**2. Clase4(String argumento)**: un constructor público que recibe un argumento de tipo String. Este constructor llama al constructor privado Clase4() e imprime un mensaje por consola.
+
+##### **Métodos**:
+
+**1. metodoPrivado()**: un método privado que no recibe argumentos y no devuelve ningún valor. Este método imprime un mensaje por consola.
+
+**2. getAtributoPrivate()**: un método público que no recibe argumentos y devuelve el valor del atributo privado atributoPrivate.
+
+**3. setAtributoPrivate(String atributoPrivate)**: un método público que recibe un argumento de tipo String y establece el valor del atributo privado atributoPrivate con el valor del argumento.
+
 GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVA/Leccion03
