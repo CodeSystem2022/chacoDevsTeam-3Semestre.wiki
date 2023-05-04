@@ -5,7 +5,7 @@
 # Manejo del forEach.
 ## **Ivan, Matias**
 ### **Paquete domain**
-#### Clase: persona
+#### Clase: Persona
 ##### Atributos:
  
 **nombre**: variable de tipo String que almacena el nombre de la persona. Es de acceso privado (private).
