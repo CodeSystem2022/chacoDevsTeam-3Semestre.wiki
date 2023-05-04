@@ -49,8 +49,8 @@ También se muestra cómo se puede realizar un unboxing, es decir, convertir una
 En resumen, este código muestra cómo se pueden utilizar las clases envolventes para trabajar con tipos primitivos como objetos en Java, lo que permite realizar operaciones y manipulaciones adicionales que no están disponibles para los tipos primitivos.
 
 # Modificadores de acceso.
-## **Paquete paquete1**
-### **Clase Clase1**
+## **Paquete: paquete1**
+### **Clase: Clase1**
 #### **Gutierrez, Rene Agustin-Balbuena, Fernando Nicolas**
 
 ##### **Atributos**:
@@ -68,7 +68,7 @@ En resumen, este código muestra cómo se pueden utilizar las clases envolventes
 
 **2. metodoProtected()**: método de acceso protegido que imprime un mensaje por consola.
 
-### **Clase Clase2**
+### **Clase: Clase2**
 #### **Espinola, Renzo**
 
 La clase Clase2 es una clase pública que pertenece al paquete paquete1. Esta clase tiene un atributo de acceso por defecto llamado atributoDefault, un constructor público y un método de acceso por defecto llamado metodoDefault.
@@ -85,7 +85,7 @@ La clase Clase2 es una clase pública que pertenece al paquete paquete1. Esta cl
 
 **1. metodoDefault()**: Es un método de acceso por defecto de la clase Clase2. Este método imprime un mensaje "Metodo default" en la consola.
 
-### **Clase ClaseHija2**
+### **Clase: ClaseHija2**
 
 #### **Espinola, Renzo**
 
@@ -95,7 +95,7 @@ La clase ClaseHija2 tiene un constructor público sin argumentos que llama al co
 
 No tiene ningún otro atributo o método propio, por lo que hereda los atributos y métodos de su superclase Clase2.
 
-### **Clase TestDefault**
+### **Clase: TestDefault**
 
 #### **Valladares, Juan Ignacio-Espinola, Renzo**
 
@@ -114,5 +114,22 @@ Pruebas con la Clase4
 También dentro del método main de la clase TestDefault se crea una instancia de la clase Clase4 utilizando la sentencia Clase4 clase4 = new Clase4("Publico");. A continuación, se imprime el valor del atributo privado atributoPrivate de la clase Clase4 con la sentencia System.out.println(clase4.getAtributoPrivate());. Luego, se modifica el valor del atributo privado atributoPrivate de la clase Clase4 con la sentencia clase4.setAtributoPrivate("Cambio"); y se vuelve a imprimir el valor actualizado del atributo con la sentencia System.out.println("clase4 = " + clase4.getAtributoPrivate());.
 
 En resumen, el código se encarga de realizar pruebas de los atributos y métodos de las clases ClaseHija2 y Clase4
+
+## **Paquete: paquete2**
+### **Clase: Clase3**
+#### **Balbuena, Fernando Nicolas**
+
+La clase Clase3 se encuentra en el paquete paquete2 y extiende la clase Clase1 del paquete paquete1. La clase Clase3 tiene un constructor público sin parámetros que llama al constructor protegido de la clase Clase1 y modifica el valor del atributo protegido atributoProtected de Clase1.
+
+##### **Atributos**:
+
+**1. atributoPublic**: atributo público de tipo String heredado de Clase1 y modificado en el constructor de Clase3.
+**2. atributoProtected**: atributo protegido de tipo String heredado de Clase1 y modificado en el constructor de Clase3.
+
+##### **Constructor**:
+
+**1. public Clase3(): constructor público de la clase Clase3 que llama al constructor protegido de Clase1 pasando el argumento "protected", modifica el valor del atributo protegido atributoProtected de Clase1 e imprime el valor del mismo.
+
+##### **Métodos**: no tiene ningún método adicional.
 
 GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVA/Leccion03
