@@ -153,4 +153,25 @@ La clase Clase3 se encuentra en el paquete paquete2 y extiende la clase Clase1 d
 
 **3. setAtributoPrivate(String atributoPrivate)**: un método público que recibe un argumento de tipo String y establece el valor del atributo privado atributoPrivate con el valor del argumento.
 
+## **Paquete: test**
+### **Clase: TestModificadoresAcceso**
+#### **Gutierrez, Rene Agustin-Balbuena, Fernando Nicolas**
+
+La clase TestModificadoresAcceso se encarga de crear objetos de las clases Clase1 y Clase3, ambas pertenecientes a paquetes distintos (paquete1 y paquete2, respectivamente), para probar el acceso a sus miembros de diferentes modificadores de acceso.
+
+La clase TestModificadoresAcceso tiene un único método main, que es el punto de entrada del programa. Dentro de este método, se realizan las siguientes acciones:
+
+1-Se crea un objeto de la clase Clase1 llamado clase1 mediante la instrucción Clase1 clase1 = new Clase1();.
+
+2-Se muestra por consola el valor del atributo público de clase1 mediante la instrucción System.out.println("clase1 = " + clase1.atributoPublic);.
+
+3-Se llama al método público de clase1 mediante la instrucción clase1.metodoPublico();.
+
+4-Se crea un objeto de la clase Clase3 llamado claseHija mediante la instrucción Clase3 claseHija = new Clase3();.
+
+5-Se muestra por consola la dirección de memoria de claseHija mediante la instrucción System.out.println("claseHija = " + claseHija);.
+
+En resumen, este programa crea objetos de diferentes clases y accede a sus miembros de diferentes modificadores de acceso para comprobar su correcto funcionamiento.
+
+
 GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVA/Leccion03
