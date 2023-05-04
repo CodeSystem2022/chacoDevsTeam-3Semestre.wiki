@@ -49,11 +49,39 @@ También se muestra cómo se puede realizar un unboxing, es decir, convertir una
 En resumen, este código muestra cómo se pueden utilizar las clases envolventes para trabajar con tipos primitivos como objetos en Java, lo que permite realizar operaciones y manipulaciones adicionales que no están disponibles para los tipos primitivos.
 
 # Modificadores de acceso.
-## Modificadores de acceso público. **Gutierrez, René Agustin.**
+## **Paquete paquete1**
+### **Clase Clase1**
+#### **Gutierrez, Rene Agustin-Balbuena, Fernando Nicolas**
 
-## Modificadores de acceso de tipo protected. **Balbuena. Fernando Nicolas.**
+##### **Atributos**:
+**1. atributoPublic**: atributo de acceso público de tipo String.
 
-## Modificadores de acceso de tipo default o package. **Espinola, Renzo.**
+**2. atributoProtected**: atributo de acceso protegido de tipo String.
 
-## Modificadores de acceso de tipo private. **Valladares, Juan Ignacio.**
+##### **Constructores**:
+**1. Clase1()**: constructor público que imprime un mensaje por consola.
+
+**2.Clase1(String atributoPublic)**: constructor protegido que imprime un mensaje por consola.
+
+##### **Métodos**:
+**1. metodoPublico()**: método de acceso público que imprime un mensaje por consola.
+
+**2. metodoProtected()**: método de acceso protegido que imprime un mensaje por consola.
+
+### **Clase Clase2**
+
+La clase Clase2 es una clase pública que pertenece al paquete paquete1. Esta clase tiene un atributo de acceso por defecto llamado atributoDefault, un constructor público y un método de acceso por defecto llamado metodoDefault.
+
+##### **Atributos**:
+
+**1. atributoDefault**: Es un atributo de acceso por defecto de tipo String que tiene un valor inicial "Valor del atributo default".
+
+##### **Constructor**:
+
+**1. Clase2()**: Es un constructor público de la clase Clase2. Este constructor inicializa el atributo atributoDefault con el valor "Modificacion del atributo default". También llama al constructor de la superclase Object. Finalmente, llama al método metodoDefault().
+
+##### **Métodos**:
+
+**1. metodoDefault()**: Es un método de acceso por defecto de la clase Clase2. Este método imprime un mensaje "Metodo default" en la consola.
+
 GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVA/Leccion03
