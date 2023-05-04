@@ -3,7 +3,7 @@
 </p>
 
 # Manejo del ForEach.
-## **Ivan, Matias**
+## **Ivan, Matias.**
 ### **Paquete domain**
 #### Clase: Persona
 ##### Atributos:
@@ -37,6 +37,16 @@ No tiene un constructor propio, pero utiliza un constructor de la clase Persona 
 
 # Autoboxing y Unboxing
 ## **Gutierrez, Juan Carlos.**
+### **Paquete test**
+#### **Clase TestAutoboxinUnboxing**
+
+Este código muestra cómo funcionan las clases envolventes o "Wrappers" en Java, las cuales son clases que encapsulan a los tipos primitivos para permitir su uso como objetos.
+
+En el código se muestra la definición de una variable enteroPrim de tipo int (tipo primitivo) y una variable entero de tipo Integer (clase envolvente del tipo int). Luego se muestra cómo se puede utilizar el método doubleValue() de la clase Integer para convertir el valor encapsulado en entero a un tipo double mediante auto-boxing.
+
+También se muestra cómo se puede realizar un unboxing, es decir, convertir una variable de tipo Integer a un tipo primitivo int. Esto se hace mediante la asignación de la variable entero a una variable de tipo int llamada entero2.
+
+En resumen, este código muestra cómo se pueden utilizar las clases envolventes para trabajar con tipos primitivos como objetos en Java, lo que permite realizar operaciones y manipulaciones adicionales que no están disponibles para los tipos primitivos.
 
 # Modificadores de acceso.
 ## Modificadores de acceso público. **Gutierrez, René Agustin.**
