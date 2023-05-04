@@ -95,4 +95,24 @@ La clase ClaseHija2 tiene un constructor público sin argumentos que llama al co
 
 No tiene ningún otro atributo o método propio, por lo que hereda los atributos y métodos de su superclase Clase2.
 
+### **Clase TestDefault**
+
+#### **Valladares, Juan Ignacio-Espinola, Renzo**
+
+El código presentado se encarga de realizar pruebas sobre los atributos y métodos de las clases definidas en los paquetes paquete1 y paquete2. A continuación, se presenta la documentación del código separada por secciones:
+
+Importaciones
+En el código se realiza la importación de la clase Clase4 del paquete paquete2. Para ello, se utiliza la sentencia import paquete2.Clase4;. La finalidad de esta importación es poder utilizar la clase Clase4 en el método main de la clase TestDefault.
+
+Clase TestDefault
+La clase TestDefault es la clase principal del programa y cuenta con el método main que es el punto de entrada del programa. En este método se realizan las pruebas de los atributos y métodos de las clases ClaseHija2 y Clase4.
+
+Pruebas con la ClaseHija2
+Dentro del método main de la clase TestDefault se crea una instancia de la clase ClaseHija2 utilizando la sentencia ClaseHija2 claseH2 = new ClaseHija2();. A continuación, se modifica el valor del atributo atributoDefault de la clase ClaseHija2 con la sentencia claseH2.atributoDefault = "Cambio dessde la prueba"; y se imprime el nuevo valor con la sentencia System.out.println("claseH2 atributo default = " + claseH2.atributoDefault);.
+
+Pruebas con la Clase4
+También dentro del método main de la clase TestDefault se crea una instancia de la clase Clase4 utilizando la sentencia Clase4 clase4 = new Clase4("Publico");. A continuación, se imprime el valor del atributo privado atributoPrivate de la clase Clase4 con la sentencia System.out.println(clase4.getAtributoPrivate());. Luego, se modifica el valor del atributo privado atributoPrivate de la clase Clase4 con la sentencia clase4.setAtributoPrivate("Cambio"); y se vuelve a imprimir el valor actualizado del atributo con la sentencia System.out.println("clase4 = " + clase4.getAtributoPrivate());.
+
+En resumen, el código se encarga de realizar pruebas de los atributos y métodos de las clases ClaseHija2 y Clase4
+
 GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVA/Leccion03
