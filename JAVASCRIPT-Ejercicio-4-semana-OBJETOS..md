@@ -52,7 +52,7 @@ La siguiente sección del código muestra cómo se puede cambiar y eliminar prop
 La siguiente sección del código muestra cuatro formas diferentes de imprimir los valores del objeto persona. La primera forma es concatenar cada valor de cada propiedad utilizando el operador +. La segunda forma utiliza un ciclo for-in para imprimir cada valor del objeto. La tercera forma utiliza la función Object.values() para crear un array con los valores del objeto, que se imprime con console.log(). La cuarta forma utiliza el método JSON.stringify() para convertir el objeto en una cadena JSON, que se imprime con console.log().
 
 ## index.html
-
+### -Valladares, juan Ignacio
 Aquí hay una explicación detallada de cada línea del código:
 
 \<!DOCTYPE html>: Es una declaración que se coloca al principio de un documento HTML para informar al navegador que se está utilizando la versión más reciente de HTML. En este caso, el tipo de documento es HTML5.
