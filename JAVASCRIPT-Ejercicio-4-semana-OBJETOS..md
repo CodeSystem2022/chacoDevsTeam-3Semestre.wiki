@@ -4,6 +4,7 @@
 
 # Objetos, introducción y métodos en JavaScrip.
 ## Script 01-04.Objetos.js
+### Balbuena Fernando Nicolas
 let x = 10;: crea una variable llamada x y le asigna el valor de 10.
 
 console.log(x.length);: intenta acceder a la propiedad length de la variable x, pero como x es un número y no un objeto, no tiene una propiedad length. Esto imprimirá undefined en la consola.
