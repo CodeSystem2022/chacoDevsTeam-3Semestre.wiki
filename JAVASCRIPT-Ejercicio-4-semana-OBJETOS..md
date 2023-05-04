@@ -3,6 +3,7 @@
 </p>
 
 # Objetos, introducción y métodos en JavaScrip.
+## Script 01-04.Objetos.js
 El código presentado es una mezcla de conceptos básicos de JavaScript relacionados con variables, objetos, ciclos y métodos de impresión de objetos.
 *La primera línea declara la variable "x" y le asigna el valor numérico 10.
 *La segunda línea intenta acceder a la propiedad "length" de la variable "x", lo cual no es posible porque "x" es un número y no tiene dicha propiedad. Esto generará un error en la consola.
