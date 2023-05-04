@@ -85,4 +85,14 @@ La clase Clase2 es una clase pública que pertenece al paquete paquete1. Esta cl
 
 **1. metodoDefault()**: Es un método de acceso por defecto de la clase Clase2. Este método imprime un mensaje "Metodo default" en la consola.
 
+### **Clase ClaseHija2**
+
+#### **Espinola, Renzo**
+
+La clase ClaseHija2 es una subclase de Clase2 que extiende su comportamiento y hereda sus atributos y métodos.
+
+La clase ClaseHija2 tiene un constructor público sin argumentos que llama al constructor sin argumentos de su superclase Clase2 utilizando la palabra clave super(). Luego, modifica el valor del atributo atributoDefault y llama al método metodoDefault().
+
+No tiene ningún otro atributo o método propio, por lo que hereda los atributos y métodos de su superclase Clase2.
+
 GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVA/Leccion03
