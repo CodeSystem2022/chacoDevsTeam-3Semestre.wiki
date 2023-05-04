@@ -26,14 +26,22 @@ En resumen, este código es un ejemplo básico de cómo trabajar con variables, 
 
 Aquí hay una explicación detallada de cada línea del código:
 
-<!DOCTYPE html>: esta línea define la versión de HTML que se está utilizando en el documento (en este caso, HTML5).
-<html lang="es">: esta línea establece el idioma principal del documento como español.
-<head>: esta etiqueta marca el comienzo del encabezado del documento, que contiene información sobre el documento que no se muestra en la página web.
-<meta charset="UTF-8">: esta línea especifica la codificación de caracteres que se utilizará para el documento (UTF-8).
-<meta http-equiv="X-UA-Compatible" content="IE=edge">: esta línea indica al navegador que se debe utilizar la versión más reciente de Internet Explorer para mostrar el contenido.
-<meta name="viewport" content="width=device-width, initial-scale=1.0">: esta línea establece la escala inicial del documento para adaptarse a la pantalla del dispositivo del usuario.
-<title>JavaScript</title>: esta línea establece el título del documento en "JavaScript".
-<body>: esta etiqueta marca el comienzo del cuerpo del documento, que contiene todo el contenido que se muestra en la página web.
-<script src="01-04.Objetos.js"></script>: esta línea incluye un archivo JavaScript externo llamado "01-04.Objetos.js". La etiqueta <script> se utiliza para agregar JavaScript al documento HTML. La atributo "src" especifica la ubicación del archivo JavaScript.
+"<!DOCTYPE html>": Es una declaración que se coloca al principio de un documento HTML para informar al navegador que se está utilizando la versión más reciente de HTML. En este caso, el tipo de documento es HTML5.
+
+"<html lang="es">": La etiqueta <html> es el elemento principal de un documento HTML. El atributo lang se utiliza para especificar el idioma principal del documento. En este caso, el idioma es español.
+
+"<head>": Es un elemento que contiene información sobre el documento que no se muestra en la página. Esta información incluye el título de la página, metadatos y enlaces a archivos externos.
+
+"<meta charset="UTF-8">": Esta etiqueta <meta> especifica la codificación de caracteres que se está utilizando en el documento. UTF-8 es una codificación de caracteres que admite una amplia gama de caracteres, incluidos los caracteres internacionales.
+
+"<meta http-equiv="X-UA-Compatible" content="IE=edge">": Esta etiqueta <meta> especifica el modo de compatibilidad que el navegador debe utilizar para mostrar el documento. En este caso, se está indicando que se utilice la última versión de Internet Explorer.
+
+"<meta name="viewport" content="width=device-width, initial-scale=1.0">": Esta etiqueta <meta> especifica cómo se debe ajustar el contenido del documento al tamaño de la pantalla del dispositivo del usuario. En este caso, se está indicando que el ancho del contenido debe ajustarse al ancho de la pantalla del dispositivo y que la escala inicial debe ser 1.0.
+
+"<title>JavaScript</title>": Esta etiqueta <title> se utiliza para establecer el título del documento, que aparece en la pestaña del navegador.
+
+"<body>": Esta etiqueta "<body>" contiene todo el contenido que se muestra en la página web, como texto, imágenes y otros elementos HTML.
+
+"<script src="01-04.Objetos.js"></script>": Esta etiqueta <script> se utiliza para agregar JavaScript al documento HTML. El atributo src especifica la ubicación del archivo JavaScript que se va a incluir. En este caso, se está incluyendo el archivo "01-04.Objetos.js".
 
 GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVASCRIPT/TSLeccion04
