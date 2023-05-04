@@ -3,6 +3,7 @@
 </p>
 
 # Clase de conexión Postgresql con Python
+## Espinola Renzo
 Este código de Python utiliza el módulo psycopg2 para conectarse a una base de datos PostgreSQL y ejecutar una consulta SELECT para recuperar todos los registros de la tabla "persona". A continuación, se detalla el funcionamiento de cada parte del código:
 
 1. import psycopg2: importa el módulo psycopg2, que proporciona una API para conectarse a una base de datos PostgreSQL desde Python.
