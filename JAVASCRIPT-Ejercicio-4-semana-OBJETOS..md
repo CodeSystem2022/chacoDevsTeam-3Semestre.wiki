@@ -4,23 +4,47 @@
 
 # Objetos, introducción y métodos en JavaScrip.
 ## Script 01-04.Objetos.js
-El código presentado es una mezcla de conceptos básicos de JavaScript relacionados con variables, objetos, ciclos y métodos de impresión de objetos.
-*La primera línea declara la variable "x" y le asigna el valor numérico 10.
-*La segunda línea intenta acceder a la propiedad "length" de la variable "x", lo cual no es posible porque "x" es un número y no tiene dicha propiedad. Esto generará un error en la consola.
-*La tercera línea imprime el string "Tipos Primitivos" en la consola.
+let x = 10;: crea una variable llamada x y le asigna el valor de 10.
 
-*A partir de la cuarta línea, se crea un objeto llamado "persona" con diferentes propiedades como "nombre", "apellido", "email" y "edad". Además, tiene un método llamado "nombreCompleto" que devuelve la concatenación del nombre y apellido.
-*Las líneas siguientes imprimen las diferentes propiedades de la persona, incluyendo el resultado del método "nombreCompleto".
-*La línea 15 imprime el apellido de la persona utilizando corchetes, que es una forma alternativa de acceder a las propiedades de un objeto.
+console.log(x.length);: intenta acceder a la propiedad length de la variable x, pero como x es un número y no un objeto, no tiene una propiedad length. Esto imprimirá undefined en la consola.
 
-*La sección "Creamos un nuevo objeto" declara un segundo objeto "persona2" utilizando la sintaxis "new Object()" y le asigna diferentes propiedades.
-*El bucle "for in" itera sobre todas las propiedades del objeto "persona" e imprime tanto el nombre de la propiedad como su valor.
+console.log('Tipos Primitivos');: imprime el string 'Tipos Primitivos' en la consola.
 
-*La sección "cambiamos y eliminamos un error" cambia dinámicamente el valor de la propiedad "apellida" (escrito con una "d" en vez de una "l" en la declaración original) y luego la elimina utilizando el operador "delete".
+let persona = {...}: crea un objeto llamado persona con cuatro propiedades: nombre, apellido, email y edad, y un método llamado nombreCompleto que concatena el nombre y el apellido y los devuelve como un string.
 
-*Las secciones siguientes presentan diferentes formas de imprimir el objeto "persona", incluyendo concatenación de strings, iteración con "for in", uso de "Object.values()" y el método "JSON.stringify()".
+console.log(persona.nombre);: imprime el valor de la propiedad nombre del objeto persona en la consola.
 
-En resumen, este código es un ejemplo básico de cómo trabajar con variables, objetos y métodos en JavaScript.
+console.log(persona.apellido);: imprime el valor de la propiedad apellido del objeto persona en la consola.
+
+console.log(persona.email);: imprime el valor de la propiedad email del objeto persona en la consola.
+
+console.log(persona.edad);: imprime el valor de la propiedad edad del objeto persona en la consola.
+
+console.log(persona);: imprime el objeto persona completo en la consola.
+
+console.log(persona.nombreCompleto());: llama al método nombreCompleto() del objeto persona y devuelve el resultado en la consola.
+
+console.log('Ejecutando con un objeto');: imprime el string 'Ejecutando con un objeto' en la consola.
+
+console.log(persona['apellido']);: intenta acceder al valor de la propiedad apellido del objeto persona utilizando la notación de corchetes, lo que es equivalente a persona.apellido. Esto imprimirá el valor de la propiedad apellido en la consola.
+
+console.log('Creamos un nuevo objeto');: imprime el string 'Creamos un nuevo objeto' en la consola.
+
+let persona2 = new Object();: crea un nuevo objeto vacío y lo asigna a la variable persona2.
+
+persona2.nombre = "Juan";: agrega la propiedad nombre al objeto persona2 y le asigna el valor "Juan".
+
+persona2.direccion = "Salada 14";: agrega la propiedad direccion al objeto persona2 y le asigna el valor "Salada 14".
+
+persona2.telefono = "5492618282821";: agrega la propiedad telefono al objeto persona2 y le asigna el valor "5492618282821".
+
+console.log(persona2.telefono);: imprime el valor de la propiedad telefono del objeto persona2 en la consola.
+
+La primera sección del código utiliza un ciclo for-in para imprimir las propiedades y valores del objeto persona. La sintaxis for(propiedad in persona) se utiliza para iterar sobre las propiedades del objeto persona, y console.log(propiedad) y console.log(persona[propiedad]) se utilizan para imprimir el nombre de cada propiedad y su valor correspondiente, respectivamente.
+
+La siguiente sección del código muestra cómo se puede cambiar y eliminar propiedades de un objeto. En este caso, se cambia el nombre de la propiedad apellida a Betancud (probablemente un error de escritura) y luego se elimina con la sentencia delete persona.apellida. El objeto modificado se imprime con console.log(persona).
+
+La siguiente sección del código muestra cuatro formas diferentes de imprimir los valores del objeto persona. La primera forma es concatenar cada valor de cada propiedad utilizando el operador +. La segunda forma utiliza un ciclo for-in para imprimir cada valor del objeto. La tercera forma utiliza la función Object.values() para crear un array con los valores del objeto, que se imprime con console.log(). La cuarta forma utiliza el método JSON.stringify() para convertir el objeto en una cadena JSON, que se imprime con console.log().
 
 ## index.html
 
