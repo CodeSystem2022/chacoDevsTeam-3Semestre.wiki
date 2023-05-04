@@ -4,7 +4,7 @@
 
 # Objetos, introducción y métodos en JavaScrip.
 ## Script 01-04.Objetos.js
-### Balbuena Fernando Nicolas
+### -Balbuena Fernando Nicolas
 let x = 10;: crea una variable llamada x y le asigna el valor de 10.
 
 console.log(x.length);: intenta acceder a la propiedad length de la variable x, pero como x es un número y no un objeto, no tiene una propiedad length. Esto imprimirá undefined en la consola.
@@ -27,10 +27,9 @@ console.log(persona.nombreCompleto());: llama al método nombreCompleto() del ob
 
 console.log('Ejecutando con un objeto');: imprime el string 'Ejecutando con un objeto' en la consola.
 
-console.log(persona['apellido']);: intenta acceder al valor de la propiedad apellido del objeto persona utilizando la notación de corchetes, lo que es equivalente a persona.apellido. Esto imprimirá el valor de la propiedad apellido en la consola.
-
 console.log('Creamos un nuevo objeto');: imprime el string 'Creamos un nuevo objeto' en la consola.
 
+### -Gutierrez, Rene Agustin
 let persona2 = new Object();: crea un nuevo objeto vacío y lo asigna a la variable persona2.
 
 persona2.nombre = "Juan";: agrega la propiedad nombre al objeto persona2 y le asigna el valor "Juan".
@@ -41,10 +40,15 @@ persona2.telefono = "5492618282821";: agrega la propiedad telefono al objeto per
 
 console.log(persona2.telefono);: imprime el valor de la propiedad telefono del objeto persona2 en la consola.
 
+### -Valdez, Carlos Federico
+console.log(persona['apellido']);: intenta acceder al valor de la propiedad apellido del objeto persona utilizando la notación de corchetes, lo que es equivalente a persona.apellido. Esto imprimirá el valor de la propiedad apellido en la consola.
+
 La primera sección del código utiliza un ciclo for-in para imprimir las propiedades y valores del objeto persona. La sintaxis for(propiedad in persona) se utiliza para iterar sobre las propiedades del objeto persona, y console.log(propiedad) y console.log(persona[propiedad]) se utilizan para imprimir el nombre de cada propiedad y su valor correspondiente, respectivamente.
 
+### -Gutierrez, Alejo Hernan
 La siguiente sección del código muestra cómo se puede cambiar y eliminar propiedades de un objeto. En este caso, se cambia el nombre de la propiedad apellida a Betancud (probablemente un error de escritura) y luego se elimina con la sentencia delete persona.apellida. El objeto modificado se imprime con console.log(persona).
 
+### -Gimenez Rios, Tatiana Tamara
 La siguiente sección del código muestra cuatro formas diferentes de imprimir los valores del objeto persona. La primera forma es concatenar cada valor de cada propiedad utilizando el operador +. La segunda forma utiliza un ciclo for-in para imprimir cada valor del objeto. La tercera forma utiliza la función Object.values() para crear un array con los valores del objeto, que se imprime con console.log(). La cuarta forma utiliza el método JSON.stringify() para convertir el objeto en una cadena JSON, que se imprime con console.log().
 
 ## index.html
