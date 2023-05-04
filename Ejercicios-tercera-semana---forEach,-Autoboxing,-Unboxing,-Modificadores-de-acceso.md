@@ -128,7 +128,7 @@ La clase Clase3 se encuentra en el paquete paquete2 y extiende la clase Clase1 d
 
 ##### **Constructor**:
 
-**1. public Clase3(): constructor público de la clase Clase3 que llama al constructor protegido de Clase1 pasando el argumento "protected", modifica el valor del atributo protegido atributoProtected de Clase1 e imprime el valor del mismo.
+**1. public Clase3()**: constructor público de la clase Clase3 que llama al constructor protegido de Clase1 pasando el argumento "protected", modifica el valor del atributo protegido atributoProtected de Clase1 e imprime el valor del mismo.
 
 ##### **Métodos**: no tiene ningún método adicional.
 
