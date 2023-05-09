@@ -120,9 +120,9 @@ setDepartamento(String departamento): Un método que establece el valor del atri
 ## Paquete test
 #### Clase: TestInstanceOf.java
 #### Gutierrez, Hernán Alejo.
-##### La clase TestInstanceOf tiene un método main que crea instancias de la clase Empleado y la subclase Gerente. También tiene un método llamado DeterminarTipo que toma un objeto Empleado como argumento y determina su tipo utilizando el operador instanceof.
+La clase TestInstanceOf tiene un método main que crea instancias de la clase Empleado y la subclase Gerente. También tiene un método llamado DeterminarTipo que toma un objeto Empleado como argumento y determina su tipo utilizando el operador instanceof.
 
-Métodos:
+##### Métodos:
 main(String[] args): Este método es el punto de entrada de la aplicación. En este método se crean dos instancias: una de la clase Empleado y otra de la subclase Gerente. La instancia de Empleado se asigna a la variable empleado1, luego se llama al método DeterminarTipo pasando empleado1 como argumento. La instancia de Gerente se asigna a la misma variable empleado1, reemplazando la instancia anterior. Finalmente, se llama al método DeterminarTipo de nuevo, pasando empleado1 como argumento.
 
 DeterminarTipo(Empleado empleado): Este método toma un objeto Empleado como argumento y determina su tipo utilizando el operador instanceof. Si el objeto es de tipo Gerente, se imprime "Es de tipo Gerente" y se convierte el objeto a un objeto Gerente. Luego se imprime el valor del atributo departamento del objeto Gerente. Si el objeto es de tipo Empleado, se imprime "Es de tipo Empleado". Si el objeto es de tipo Object, se imprime "Es de tipo Object".
