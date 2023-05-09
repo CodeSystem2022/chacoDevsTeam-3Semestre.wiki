@@ -86,8 +86,6 @@ La clase también tiene un método "obtenerDetalles()" (getDetails) que devuelve
 
 En general, esta clase proporciona una representación básica de un empleado con un nombre y un salario y permite la personalización a través de subclases y anulaciones de métodos.
 
-
-## Paquete: domain
 ### Clase: Gerente.java
 #### Ivan, Matias.
 ##### Descripción general:
