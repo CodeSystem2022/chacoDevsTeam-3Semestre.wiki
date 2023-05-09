@@ -71,3 +71,14 @@ En el método main(), se crea un objeto Empleado (empleado1) de la clase Emplead
 A continuación, se crea un objeto Gerente (gerente1) de la clase Gerente con nombre "Jose", sueldo de 5000 y departamento "Sistemas". El objeto gerente1 se asigna a la variable empleado1 (de tipo Empleado). Luego, se llama al método imprimir() con el objeto empleado1 como argumento. Como empleado1 se ha reasignado con el objeto gerente1, el método imprimir() imprime los detalles del objeto gerente1 en la consola, que incluyen el nombre "Jose", el sueldo de 5000 y el departamento "Sistemas".
 
 En resumen, el código prueba la funcionalidad de la sobreescritura de métodos. La clase Gerente sobrescribe el método obtenerDetalles() de la clase Empleado para agregar información adicional sobre el departamento. Al llamar al método obtenerDetalles() en el objeto gerente1, se llama a la versión sobreescrita del método en la clase Gerente, y se imprime información adicional sobre el departamento en la consola.
+
+
+
+
+
+
+
+
+
+
+GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVA/Leccion04
