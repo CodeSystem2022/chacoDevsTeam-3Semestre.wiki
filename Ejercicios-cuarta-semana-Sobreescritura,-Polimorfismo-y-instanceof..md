@@ -105,17 +105,27 @@ Este método toma un parámetro nombre de tipo String y establece el valor del a
 
 ### Clase: Gerente.java
 #### Ivan, Matias.
-##### Descripción general:
+##### Atributos:
 
-La clase "Gerente" hereda los atributos y métodos de la clase "Empleado" y añade un atributo "departamento" específico de la clase "Gerente" y un método "obtenerDetalles()" que devuelve los detalles del gerente con información adicional sobre su departamento.
+departamento: Un atributo de tipo String que representa el departamento en el que trabaja el gerente.
+
+##### Constructores:
+Gerente(String nombre, double sueldo, String departamento): Un constructor que recibe tres parámetros: nombre, sueldo y departamento. El constructor llama al constructor de la superclase Empleado utilizando la palabra clave super y pasa los parámetros nombre y sueldo. Luego, inicializa el atributo departamento con el valor del parámetro departamento.
+
+##### Métodos:
+obtenerDetalles(): Un método sobrescrito que devuelve un String que representa los detalles del gerente, incluyendo el nombre, sueldo y departamento. El método llama al método obtenerDetalles() de la superclase Empleado utilizando la palabra clave super y concatena el valor del atributo departamento al resultado.
+getDepartamento(): Un método que devuelve el valor del atributo departamento.
+setDepartamento(String departamento): Un método que establece el valor del atributo departamento con el valor del parámetro departamento.
 
 ## Paquete test
 #### Clase: TestInstanceOf.java
 #### Gutierrez, Hernán Alejo.
+##### La clase TestInstanceOf tiene un método main que crea instancias de la clase Empleado y la subclase Gerente. También tiene un método llamado DeterminarTipo que toma un objeto Empleado como argumento y determina su tipo utilizando el operador instanceof.
 
+Métodos:
+main(String[] args): Este método es el punto de entrada de la aplicación. En este método se crean dos instancias: una de la clase Empleado y otra de la subclase Gerente. La instancia de Empleado se asigna a la variable empleado1, luego se llama al método DeterminarTipo pasando empleado1 como argumento. La instancia de Gerente se asigna a la misma variable empleado1, reemplazando la instancia anterior. Finalmente, se llama al método DeterminarTipo de nuevo, pasando empleado1 como argumento.
 
-
-
+DeterminarTipo(Empleado empleado): Este método toma un objeto Empleado como argumento y determina su tipo utilizando el operador instanceof. Si el objeto es de tipo Gerente, se imprime "Es de tipo Gerente" y se convierte el objeto a un objeto Gerente. Luego se imprime el valor del atributo departamento del objeto Gerente. Si el objeto es de tipo Empleado, se imprime "Es de tipo Empleado". Si el objeto es de tipo Object, se imprime "Es de tipo Object".
 
 
 GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVA/Leccion04
