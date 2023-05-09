@@ -53,7 +53,7 @@ En resumen, la clase Gerente extiende la funcionalidad de la clase Empleado al a
 
 ##  Paquete: test
 ### Clase: TestSobreescritura.java
-#### Valdez, Carlos Federico.
+#### Gutierrez, Rene Agustin - Valdez, Carlos Federico.
 ##### Descripción general:
 
 El código es una clase de prueba (TestSobreescritura) que contiene un método main(). En el método main() se crean dos objetos Empleado (uno de la clase Empleado y otro de la clase Gerente) y se llama al método imprimir() para imprimir los detalles de cada objeto.
@@ -76,15 +76,32 @@ En resumen, el código prueba la funcionalidad de la sobreescritura de métodos.
 ## Paquete: domain
 ### Clase: Empleado.java
 #### Gutierrez, Juan Carlos.
-##### Descripción general:
+##### Atributos
+La clase "Empleado" tiene dos atributos protegidos:
 
-Este es un código Java para la clase "Empleado", que representa a un empleado. La clase tiene dos variables de instancia, "nombre" (nombre) y "sueldo" (salario), y un constructor que inicializa estas variables.
+'nombre' de tipo 'String': representa el nombre del empleado.
+'sueldo' de tipo 'double': representa el sueldo del empleado.
+Estos atributos se inicializan en el constructor y se pueden acceder y modificar utilizando los métodos de acceso (getters) y establecimiento (setters).
 
-La clase también tiene métodos getter y setter para ambas variables de instancia. El método "getNombre()" devuelve el nombre del empleado, mientras que el método "setNombre(String nombre)" establece el nombre del empleado en el valor dado. De manera similar, el método "getSueldo()" devuelve el salario del empleado, mientras que el método "setSueldo(double sueldo)" establece el salario del empleado en el valor dado.
+#### Constructor
+La clase "Empleado" tiene un constructor que toma dos parámetros: 'nombre' y 'sueldo'. Este constructor se utiliza para crear un objeto "Empleado" y establecer los valores iniciales de los atributos 'nombre' y 'sueldo'.
+El constructor toma un parámetro 'nombre' de tipo 'String' y un parámetro 'sueldo' de tipo 'double'. Dentro del constructor, se asigna el valor del parámetro 'nombre' al atributo 'nombre' del objeto actual y se asigna el valor del parámetro 'sueldo' al atributo 'sueldo' del objeto actual.
 
-La clase también tiene un método "obtenerDetalles()" (getDetails) que devuelve una representación de cadena del nombre y salario del empleado. Este método se puede anular en las subclases para proporcionar una implementación más específica.
+#### Métodos
+La clase "Empleado" tiene cinco métodos públicos:
+Método para la sobreescritura
+'obtenerDetalles()': Este método devuelve una cadena de texto que representa los detalles del empleado, incluyendo su nombre y sueldo. Este método se puede sobrescribir en clases hijas para proporcionar una representación más detallada o diferente de los detalles del empleado.
+Este método devuelve una cadena de texto que combina el valor del atributo 'nombre' y el valor del atributo 'sueldo'.
 
-En general, esta clase proporciona una representación básica de un empleado con un nombre y un salario y permite la personalización a través de subclases y anulaciones de métodos.
+Métodos de acceso (getters)
+'getNombre()': Este método devuelve el valor del atributo 'nombre'. Simplemente devuelve el valor del atributo 'nombre'.
+'getSueldo()': Este método devuelve el valor del atributo 'sueldo'. Simplemente devuelve el valor del atributo 'sueldo'.
+
+Métodos de establecimiento (setters)
+'setNombre()': Este método establece el valor del atributo nombre. El método toma un parámetro nombre de tipo String y establece el valor del atributo nombre del objeto actual en ese valor.
+Este método toma un parámetro nombre de tipo String y establece el valor del atributo nombre del objeto actual en ese valor.
+
+'setSueldo()': Este método establece el valor del atributo sueldo. El método toma un parámetro sueldo de tipo double y establece el valor del atributo sueldo del objeto actual en ese valor.
 
 ### Clase: Gerente.java
 #### Ivan, Matias.
