@@ -72,6 +72,33 @@ A continuación, se crea un objeto Gerente (gerente1) de la clase Gerente con no
 
 En resumen, el código prueba la funcionalidad de la sobreescritura de métodos. La clase Gerente sobrescribe el método obtenerDetalles() de la clase Empleado para agregar información adicional sobre el departamento. Al llamar al método obtenerDetalles() en el objeto gerente1, se llama a la versión sobreescrita del método en la clase Gerente, y se imprime información adicional sobre el departamento en la consola.
 
+# Proyecto InstanceOf:
+## Paquete: domain
+### Clase: Empleado.java
+#### Gutierrez, Juan Carlos.
+##### Descripción general:
+
+Este es un código Java para la clase "Empleado", que representa a un empleado. La clase tiene dos variables de instancia, "nombre" (nombre) y "sueldo" (salario), y un constructor que inicializa estas variables.
+
+La clase también tiene métodos getter y setter para ambas variables de instancia. El método "getNombre()" devuelve el nombre del empleado, mientras que el método "setNombre(String nombre)" establece el nombre del empleado en el valor dado. De manera similar, el método "getSueldo()" devuelve el salario del empleado, mientras que el método "setSueldo(double sueldo)" establece el salario del empleado en el valor dado.
+
+La clase también tiene un método "obtenerDetalles()" (getDetails) que devuelve una representación de cadena del nombre y salario del empleado. Este método se puede anular en las subclases para proporcionar una implementación más específica.
+
+En general, esta clase proporciona una representación básica de un empleado con un nombre y un salario y permite la personalización a través de subclases y anulaciones de métodos.
+
+
+## Paquete: domain
+### Clase: Gerente.java
+#### Ivan, Matias.
+##### Descripción general:
+
+La clase "Gerente" hereda los atributos y métodos de la clase "Empleado" y añade un atributo "departamento" específico de la clase "Gerente" y un método "obtenerDetalles()" que devuelve los detalles del gerente con información adicional sobre su departamento.
+
+
+
+
+
+
 
 
 
