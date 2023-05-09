@@ -2,7 +2,7 @@
     <img width="33%" src="https://user-images.githubusercontent.com/70241433/232640719-3eabe899-465b-499a-ab27-4833f1eacec7.png"> 
 </p>
 
-# Proyecto Sobreescrituta
+# Proyecto Sobreescritura y Polimorfismo:
 ## Paquete: domain
 ### Clase: Empleado.java
 #### Valladares, Juan Ignacio.
@@ -50,3 +50,24 @@ obtenerDetalles(): método público que devuelve una cadena de caracteres que co
 Los métodos de acceso (getters) y de modificación (setters) heredados de la clase Empleado también están disponibles en la clase Gerente. En particular, los métodos getNombre(), getSueldo(), setNombre() y setSueldo() se pueden utilizar para acceder y actualizar los atributos heredados de la clase Empleado.
 
 En resumen, la clase Gerente extiende la funcionalidad de la clase Empleado al agregar un atributo específico de Gerente y proporcionar un método para obtener detalles que incluya información adicional sobre el departamento. El constructor de la clase Gerente utiliza el constructor de la clase Empleado a través de la palabra clave super para inicializar los atributos heredados de la clase Empleado.
+
+##  Paquete: test
+### Clase: TestSobreescritura.java
+#### Valdez, Carlos Federico.
+##### Descripción general:
+
+El código es una clase de prueba (TestSobreescritura) que contiene un método main(). En el método main() se crean dos objetos Empleado (uno de la clase Empleado y otro de la clase Gerente) y se llama al método imprimir() para imprimir los detalles de cada objeto.
+
+##### Métodos:
+
+main(String[] args): método principal de la clase TestSobreescritura. Este método crea dos objetos Empleado (uno de la clase Empleado y otro de la clase Gerente) y llama al método imprimir() para imprimir los detalles de cada objeto.
+
+imprimir(Empleado empleado): método estático que toma un objeto Empleado como argumento y lo imprime en la consola. Este método llama al método obtenerDetalles() del objeto Empleado para obtener los detalles y los imprime en la consola.
+
+##### Comportamiento:
+
+En el método main(), se crea un objeto Empleado (empleado1) de la clase Empleado con nombre "Juan" y sueldo de 10000. Luego, se llama al método imprimir() con el objeto empleado1 como argumento. El método imprimir() imprime los detalles del objeto empleado1 en la consola, que incluyen el nombre "Juan" y el sueldo de 10000.
+
+A continuación, se crea un objeto Gerente (gerente1) de la clase Gerente con nombre "Jose", sueldo de 5000 y departamento "Sistemas". El objeto gerente1 se asigna a la variable empleado1 (de tipo Empleado). Luego, se llama al método imprimir() con el objeto empleado1 como argumento. Como empleado1 se ha reasignado con el objeto gerente1, el método imprimir() imprime los detalles del objeto gerente1 en la consola, que incluyen el nombre "Jose", el sueldo de 5000 y el departamento "Sistemas".
+
+En resumen, el código prueba la funcionalidad de la sobreescritura de métodos. La clase Gerente sobrescribe el método obtenerDetalles() de la clase Empleado para agregar información adicional sobre el departamento. Al llamar al método obtenerDetalles() en el objeto gerente1, se llama a la versión sobreescrita del método en la clase Gerente, y se imprime información adicional sobre el departamento en la consola.
