@@ -92,14 +92,9 @@ En general, esta clase proporciona una representación básica de un empleado co
 
 La clase "Gerente" hereda los atributos y métodos de la clase "Empleado" y añade un atributo "departamento" específico de la clase "Gerente" y un método "obtenerDetalles()" que devuelve los detalles del gerente con información adicional sobre su departamento.
 
-
-
-
-
-
-
-
-
+## Paquete test
+#### Clase: TestInstanceOf.java
+#### Gutierrez, Hernán Alejo.
 
 
 
