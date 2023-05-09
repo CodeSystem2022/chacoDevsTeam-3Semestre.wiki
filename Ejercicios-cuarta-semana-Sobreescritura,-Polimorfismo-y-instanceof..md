@@ -2,18 +2,21 @@
     <img width="33%" src="https://user-images.githubusercontent.com/70241433/232640719-3eabe899-465b-499a-ab27-4833f1eacec7.png"> 
 </p>
 
-# Atributos:
+# Paquete: domain
+## Clase: Empleado.java
+### Valladares, Juan Ignacio.
+#### Atributos:
 
 nombre: variable protegida de tipo String que almacena el nombre del empleado.
 sueldo: variable protegida de tipo double que almacena el sueldo del empleado.
 Los atributos están definidos como protegidos, lo que significa que son accesibles para la clase Empleado y cualquier clase que extienda Empleado.
 
-# Constructor:
+#### Constructor:
 
 Empleado(String nombre, double sueldo): constructor que toma dos parámetros: nombre y sueldo, y los utiliza para inicializar los atributos nombre y sueldo.
 El constructor es público y se utiliza para crear objetos de la clase Empleado. Cuando se crea un objeto de la clase Empleado, se deben proporcionar valores para el nombre y el sueldo.
 
-# Métodos:
+#### Métodos:
 
 obtenerDetalles(): método público que devuelve una cadena de caracteres que contiene los detalles del empleado, incluyendo su nombre y sueldo. Este método se utiliza para obtener una representación textual de los detalles del empleado.
 
