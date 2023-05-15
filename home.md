@@ -25,3 +25,4 @@
 ### 2. [Ejercicios segunda semana-Manejo de Archivos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/PYTHON-Segunda-Semana-Manejo-Archivos)
 ### 3. [Ejercicios tercera semana-Proyecto catalogo pelicula](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/PROYECTO:-CAT%C3%81LOGO-PEL%C3%8DCULAS)
 ### 4. [Ejercicios cuarta semana-Postgresql y Python](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Postgresql-y-Python)
+### 5. [Registros con Postgresql y Python]
