@@ -210,4 +210,4 @@ Cierre de la conexión:
 En el bloque finally, se cierra la conexión utilizando el método close().
 En resumen, el código muestra cómo establecer una conexión a una base de datos PostgreSQL utilizando psycopg2, ejecutar una sentencia SQL de eliminación de un registro en una tabla y obtener el número de registros eliminados. Asegura que la conexión se cierre correctamente y maneja posibles excepciones durante el proceso.
 
-GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Manejo-de-Registros-con-Postgresql-y-Python
+GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/PYTHON/Leccion04/BD
