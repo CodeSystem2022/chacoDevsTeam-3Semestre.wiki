@@ -156,3 +156,61 @@ console.log(madre.telefono);
 
 Esta línea de código imprime en la consola el valor de la propiedad telefono del objeto madre. Como se asignó un valor específico en el paso anterior, se imprimirá el valor '5492618383832'.
 En resumen, el código realiza operaciones de asignación de valores a propiedades y muestra el resultado de acceder a esas propiedades en diferentes objetos. También muestra cómo agregar propiedades al prototipo de una función constructora y cómo las propiedades pueden ser independientes en cada objeto o heredadas del prototipo.
+
+## Uso de Call
+### Gimenez Rios, Tatiana Tamara
+
+El código proporcionado define dos objetos (persona4 y persona5) y realiza las siguientes acciones:
+
+persona4:
+
+El objeto persona4 tiene las propiedades nombre y apellido, que representan el nombre y el apellido de una persona, respectivamente.
+También tiene el método nombreComleto2, que acepta dos argumentos (titulo y telefono).
+El método nombreComleto2 combina los valores de titulo, nombre, apellido y telefono para crear una cadena de texto que representa el nombre completo y el título de la persona junto con su número de teléfono.
+Para acceder a las propiedades nombre y apellido del objeto actual (persona4), se utiliza la sintaxis this.nombre y this.apellido.
+persona5:
+
+El objeto persona5 tiene las propiedades nombre y apellido, que representan el nombre y el apellido de otra persona, respectivamente.
+console.log(persona4.nombreComleto2('Lic.', '549261848485'));:
+
+Esta línea de código muestra en la consola el resultado de llamar al método nombreComleto2 del objeto persona4 y pasar los argumentos 'Lic.' y '549261848485'.
+El método nombreComleto2 combina los argumentos proporcionados con los valores de nombre y apellido del objeto persona4 y devuelve una cadena de texto con el formato titulo: nombre apellido telefono.
+El resultado impreso en la consola será 'Lic.: Juan Perez 549261848485'.
+console.log(persona4.nombreComleto2.call(persona5, 'Ing.', '5492618585856'));:
+
+Esta línea de código muestra en la consola el resultado de llamar al método nombreComleto2 del objeto persona4, pero utilizando el método call() para establecer explícitamente el valor de this como el objeto persona5.
+Al utilizar call(persona5, 'Ing.', '5492618585856'), el objeto persona5 se convierte en el objeto al que se asigna el valor de this dentro del método nombreComleto2.
+El resultado impreso en la consola será 'Ing.: Carlos Lara 5492618585856', ya que ahora se utiliza el nombre y el apellido del objeto persona5 en lugar de los valores de nombre y apellido del objeto persona4.
+En resumen, el código crea objetos persona4 y persona5 con propiedades de nombre y apellido, y el método nombreComleto2 se utiliza para combinar información personal y mostrarla en la consola. Se utiliza call() para cambiar el objeto de contexto y utilizar diferentes valores para crear la cadena de texto.
+
+## Uso de Apply
+### Espinola, Renzo Oscar Alejo
+
+El código proporcionado realiza las siguientes acciones y muestra los resultados en la consola:
+
+nombreCompleto2: function(titulo, telefono){...}:
+
+El código define una función llamada nombreCompleto2 que acepta dos parámetros: titulo y telefono.
+Dentro de la función, se construye una cadena de texto concatenando los valores de titulo, nombre, apellido y telefono.
+El resultado de la concatenación se devuelve como el resultado de la función.
+console.log(persona4.nombreCompleto2('Lic.', '549261848485'));:
+
+Esta línea de código llama al método nombreCompleto2 del objeto persona4 y pasa los argumentos 'Lic.' y '549261848485'.
+El método nombreCompleto2 combina los argumentos proporcionados con los valores de nombre y apellido del objeto persona4, y devuelve una cadena de texto con el formato titulo: nombre apellido telefono.
+El resultado impreso en la consola será 'Lic.: Juan Perez 549261848485'.
+console.log(persona4.nombreCompleto2.call(persona5, 'Ing.', '5492618585856'));:
+
+Esta línea de código utiliza el método call() para llamar al método nombreCompleto2 del objeto persona4 y establecer explícitamente el valor de this como el objeto persona5.
+Al utilizar call(persona5, 'Ing.', '5492618585856'), el objeto persona5 se convierte en el objeto al que se asigna el valor de this dentro del método nombreCompleto2.
+El resultado impreso en la consola será 'Ing.: Carlos Lara 5492618585856', ya que ahora se utiliza el nombre y el apellido del objeto persona5 en lugar de los valores de nombre y apellido del objeto persona4.
+let arreglo = ['Ing.','5492618686865'];:
+
+Se define un arreglo llamado arreglo que contiene dos elementos: 'Ing.' y '5492618686865'.
+console.log(persona4.nombreCompleto2.apply(persona5,arreglo));:
+
+Esta línea de código utiliza el método apply() para llamar al método nombreCompleto2 del objeto persona4 y establecer explícitamente el valor de this como el objeto persona5.
+Además, el arreglo arreglo se pasa como argumento a la función nombreCompleto2.
+El método apply() toma un arreglo de argumentos y los pasa como argumentos individuales a la función.
+En este caso, se pasa el contenido de arreglo como argumentos a nombreCompleto2, lo que resulta en una llamada equivalente a persona4.nombreCompleto2('Ing.', '5492618686865').
+El resultado impreso en la consola será 'Ing.: Carlos Lara 5492618686865', ya que ahora se utiliza el nombre y el apellido del objeto persona5 junto con los valores proporcionados en el arreglo.
+En resumen, el código muestra cómo llamar al método nombreCompleto2 con diferentes objetos y argumentos utilizando los métodos call() y apply(). Además, muestra cómo se puede utilizar un arreglo como argumento con `
