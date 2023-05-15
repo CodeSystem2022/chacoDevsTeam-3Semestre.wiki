@@ -213,4 +213,6 @@ Además, el arreglo arreglo se pasa como argumento a la función nombreCompleto2
 El método apply() toma un arreglo de argumentos y los pasa como argumentos individuales a la función.
 En este caso, se pasa el contenido de arreglo como argumentos a nombreCompleto2, lo que resulta en una llamada equivalente a persona4.nombreCompleto2('Ing.', '5492618686865').
 El resultado impreso en la consola será 'Ing.: Carlos Lara 5492618686865', ya que ahora se utiliza el nombre y el apellido del objeto persona5 junto con los valores proporcionados en el arreglo.
-En resumen, el código muestra cómo llamar al método nombreCompleto2 con diferentes objetos y argumentos utilizando los métodos call() y apply(). Además, muestra cómo se puede utilizar un arreglo como argumento con `
+En resumen, el código muestra cómo llamar al método nombreCompleto2 con diferentes objetos y argumentos utilizando los métodos call() y apply().
+
+GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVASCRIPT/TSLeccion04
