@@ -18,6 +18,7 @@
 ### 2. [Ejercicios segunda semana-Bloque y muchos más](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-segunda-semana---Bloques-y-muchos-m%C3%A1s.)
 ### 3. [Ejercicios tercera semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-tercera-semana---forEach,-Autoboxing,-Unboxing,-Modificadores-de-acceso)
 ### 4. [Ejercicios cuarta semana Sobreescritura, Polimorfismo y instanceof.](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-cuarta-semana-Sobreescritura,-Polimorfismo-y-instanceof.)
+### 5. [Ejercicios quinta semana Conversión de objetos, Downcasting, Upcasting, hashcode, equals, abstracción]
 
 ## **PYTHON**
 
@@ -25,4 +26,4 @@
 ### 2. [Ejercicios segunda semana-Manejo de Archivos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/PYTHON-Segunda-Semana-Manejo-Archivos)
 ### 3. [Ejercicios tercera semana-Proyecto catalogo pelicula](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/PROYECTO:-CAT%C3%81LOGO-PEL%C3%8DCULAS)
 ### 4. [Ejercicios cuarta semana-Postgresql y Python](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Postgresql-y-Python)
-### 5. [Registros con Postgresql y Python]
+### 5. [Ejercicios quinta semana Registros con Postgresql y Python]
