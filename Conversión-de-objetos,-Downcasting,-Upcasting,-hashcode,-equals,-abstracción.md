@@ -327,3 +327,5 @@ public static void main(String[] args): Es el método principal que se ejecuta c
 FiguraGeometrica figura = new Rectangulo("Rectangulo"): Crea un objeto de tipo Rectangulo y lo asigna a una variable de tipo FiguraGeometrica. Utiliza el constructor de la clase Rectangulo pasando el argumento "Rectangulo" como tipo de figura.
 figura.dibujar(): Llama al método dibujar() del objeto figura, que imprimirá un mensaje específico para el tipo de figura geométrica.
 En resumen, la clase testAbstractas crea un objeto de tipo Rectangulo y lo trata como un objeto de tipo FiguraGeometrica. Esto demuestra el concepto de polimorfismo, donde un objeto de una clase derivada (Rectangulo) se puede tratar como un objeto de una clase base (FiguraGeometrica). El método dibujar() de la clase Rectangulo se ejecutará debido a la implementación del polimorfismo, y se imprimirá un mensaje específico para el rectángulo.
+
+GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVA/Leccion05
