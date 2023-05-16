@@ -270,3 +270,60 @@ if(empleado1.hashCode() == empleado2.hashCode()): Compara los valores de hash de
 
 En resumen, el código muestra cómo utilizar los métodos equals(), hashCode() y el operador == para comparar objetos en Java. Estos métodos y operadores se heredan de la clase Object, que es la clase base de todas las clases en Java. Los métodos equals() y hashCode() son utilizados para comparar el contenido y obtener un valor de hash de un objeto, respectivamente, mientras que el operador == se utiliza para comparar las referencias de los objetos.
 
+# Proyecto ClasesAbstractas:
+## Paquete: domain
+### Clase: FiguraGeometrica.java
+#### Gutierrez, Rene Agustin.
+#### Atributos:
+
+protected String tipoFigura: Es un atributo protegido que representa el tipo de figura geométrica. Está disponible para las subclases de FiguraGeometrica.
+
+#### Constructor:
+
+protected FiguraGeometrica(String tipoFigura): Es un constructor protegido que recibe como parámetro el tipo de figura geométrica y lo asigna al atributo tipoFigura.
+
+#### Método abstracto:
+
+public abstract void dibujar(): Es un método abstracto que no tiene implementación en la clase FiguraGeometrica. Las subclases de FiguraGeometrica deben proporcionar una implementación concreta para este método.
+Métodos getter y setter:
+
+public String getTipoFigura(): Es un método público que devuelve el valor del atributo tipoFigura.
+public void setTipoFigura(String tipoFigura): Es un método público que establece el valor del atributo tipoFigura utilizando el valor pasado como argumento.
+Método toString():
+
+@Override public String toString(): Es un método anulado de la clase Object que devuelve una representación de cadena de la instancia de FiguraGeometrica. La representación de cadena incluye el valor del atributo tipoFigura.
+En resumen, la clase FiguraGeometrica es una clase abstracta que proporciona una estructura básica para representar figuras geométricas. Define un atributo protegido, un constructor para inicializar el atributo, un método abstracto para dibujar la figura y métodos getter y setter para acceder al atributo. Las subclases de FiguraGeometrica deben proporcionar una implementación para el método dibujar().
+
+### Clase: FiguraGeometrica.java
+#### Valdez, Federico.
+#### Paquete y clase:
+
+package domain: Define el paquete domain al que pertenece la clase Rectangulo.
+public class Rectangulo extends FiguraGeometrica: Define la clase Rectangulo que extiende la clase FiguraGeometrica, lo que significa que Rectangulo es una subclase de FiguraGeometrica.
+
+#### Constructor:
+
+public Rectangulo(String tipoFigura): Es un constructor público de la clase Rectangulo que recibe como parámetro el tipo de figura geométrica y lo pasa al constructor de la clase base FiguraGeometrica utilizando super(tipoFigura). Esto permite inicializar el atributo tipoFigura de la clase base.
+
+Método dibujar():
+
+@Override public void dibujar(): Es un método anulado de la clase FiguraGeometrica que implementa la forma de dibujar un rectángulo. En este caso, simplemente imprime "Se imprime un: " seguido del nombre de la clase actual obtenido mediante this.getClass().getSimpleName().
+En resumen, la clase Rectangulo es una subclase de FiguraGeometrica que hereda su atributo tipoFigura y su método dibujar(). La clase Rectangulo proporciona su propia implementación para el método dibujar(), que imprime un mensaje indicando que se está imprimiendo un rectángulo. Al crear un objeto Rectangulo, se debe proporcionar el tipo de figura geométrica en el constructor, que se pasa a la clase base para su inicialización.
+
+## Paquete: test
+### Clase: TestAbstractas.java
+#### Valdez, Federico.
+
+Paquete y clase:
+
+package test: Define el paquete test al que pertenece la clase testAbstractas.
+public class testAbstractas: Define la clase testAbstractas.
+Importación de clases:
+
+import domain.*: Importa todas las clases del paquete domain, lo que incluye la clase FiguraGeometrica y la clase Rectangulo.
+Método main:
+
+public static void main(String[] args): Es el método principal que se ejecuta cuando se inicia la aplicación.
+FiguraGeometrica figura = new Rectangulo("Rectangulo"): Crea un objeto de tipo Rectangulo y lo asigna a una variable de tipo FiguraGeometrica. Utiliza el constructor de la clase Rectangulo pasando el argumento "Rectangulo" como tipo de figura.
+figura.dibujar(): Llama al método dibujar() del objeto figura, que imprimirá un mensaje específico para el tipo de figura geométrica.
+En resumen, la clase testAbstractas crea un objeto de tipo Rectangulo y lo trata como un objeto de tipo FiguraGeometrica. Esto demuestra el concepto de polimorfismo, donde un objeto de una clase derivada (Rectangulo) se puede tratar como un objeto de una clase base (FiguraGeometrica). El método dibujar() de la clase Rectangulo se ejecutará debido a la implementación del polimorfismo, y se imprimirá un mensaje específico para el rectángulo.
