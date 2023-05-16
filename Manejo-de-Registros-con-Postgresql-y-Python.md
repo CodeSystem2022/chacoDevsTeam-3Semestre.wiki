@@ -210,4 +210,69 @@ Cierre de la conexión:
 En el bloque finally, se cierra la conexión utilizando el método close().
 En resumen, el código muestra cómo establecer una conexión a una base de datos PostgreSQL utilizando psycopg2, ejecutar una sentencia SQL de eliminación de un registro en una tabla y obtener el número de registros eliminados. Asegura que la conexión se cierre correctamente y maneja posibles excepciones durante el proceso.
 
+## Insertar varios registros
+### Ivan, Matias
+#### Clase: i_v_registros.py
+
+El código proporcionado se conecta a una base de datos PostgreSQL utilizando la biblioteca psycopg2 y realiza una inserción múltiple de registros en la tabla "persona". Aquí está la documentación de cada parte del código:
+
+Importar el módulo psycopg2:
+
+import psycopg2 importa el módulo necesario para conectarse a PostgreSQL utilizando Python.
+Establecer la conexión a la base de datos:
+
+conexion = psycopg2.connect(...) crea una conexión a la base de datos PostgreSQL. Los parámetros utilizados son: usuario ('user'), contraseña ('password'), host, puerto y nombre de la base de datos ('database').
+Iniciar el bloque try-except-finally:
+
+try: inicia el bloque de código donde se realizará la operación principal.
+except Exception as e: captura cualquier excepción que se produzca durante la ejecución del bloque de código y la asigna a la variable e.
+finally: indica un bloque de código que se ejecutará siempre, independientemente de si se produjo una excepción o no.
+Ejecutar la inserción múltiple de registros:
+
+with conexion: utiliza un contexto para asegurarse de que se realice correctamente la transacción en la base de datos.
+with conexion.cursor() as cursor: crea un cursor para ejecutar comandos SQL en la base de datos.
+sentencia = 'INSERT INTO persona (nombre, apellido, email) VALUES (%s, %s, %s)' define la sentencia SQL de inserción con tres marcadores de posición (%s) para los valores.
+valores = (...) es una tupla de tuplas que contiene los valores de los registros a insertar.
+cursor.executemany(sentencia, valores) ejecuta la sentencia SQL varias veces, una para cada conjunto de valores en la tupla de tuplas.
+registros_insertados = cursor.rowcount obtiene el número de registros insertados exitosamente.
+print(f"Los registros insertados son: {registros_insertados}") muestra el número de registros insertados.
+Manejo de excepciones y cierre de la conexión:
+
+except Exception as e: captura cualquier excepción que se produzca durante la ejecución del bloque try y la muestra en pantalla.
+finally: asegura que la conexión a la base de datos se cierre correctamente, independientemente de si se produjo una excepción o no.
+Espero que esta documentación te sea útil para comprender el código.
+
+## Borrar varios registros
+### Ivan, Matias
+#### Clase: i_v_registros.py
+
+El código proporcionado utiliza la biblioteca psycopg2 para conectarse a una base de datos PostgreSQL y ejecutar una sentencia de eliminación de registros en la tabla "persona". Aquí está la documentación del código:
+
+Importar el módulo psycopg2:
+
+import psycopg2 importa el módulo necesario para conectarse a PostgreSQL utilizando Python.
+Establecer la conexión a la base de datos:
+
+conexion = psycopg2.connect(...) crea una conexión a la base de datos PostgreSQL. Los parámetros utilizados son: usuario ('user'), contraseña ('password'), host, puerto y nombre de la base de datos ('database').
+Iniciar el bloque try-except-finally:
+
+try: inicia el bloque de código donde se realizará la operación principal.
+except Exception as e: captura cualquier excepción que se produzca durante la ejecución del bloque de código y la asigna a la variable e.
+finally: indica un bloque de código que se ejecutará siempre, independientemente de si se produjo una excepción o no.
+Ejecutar la sentencia de eliminación de registros:
+
+with conexion: utiliza un contexto para asegurarse de que se realice correctamente la transacción en la base de datos.
+with conexion.cursor() as cursor: crea un cursor para ejecutar comandos SQL en la base de datos.
+sentencia = "DELETE FROM persona WHERE id_persona IN %s" define la sentencia SQL de eliminación utilizando el operador IN con un marcador de posición (%s) para los valores.
+entrada = input("Digite los numeros de registros a eliminar (separados por coma): ") solicita al usuario que ingrese los números de registro separados por coma que se eliminarán.
+valores = (tuple(entrada.split(",")),) convierte la entrada en una tupla de valores para usar en la sentencia SQL.
+cursor.execute(sentencia, valores) ejecuta la sentencia SQL con los valores proporcionados.
+registros_eliminados = cursor.rowcount obtiene el número de registros eliminados exitosamente.
+print(f"Los registros eliminados son: {registros_eliminados}") muestra el número de registros eliminados.
+Manejo de excepciones y cierre de la conexión:
+
+except Exception as e: captura cualquier excepción que se produzca durante la ejecución del bloque try y la muestra en pantalla.
+finally: asegura que la conexión a la base de datos se cierre correctamente, independientemente de si se produjo una excepción o no.
+Espero que esta documentación te sea útil para comprender el código.
+
 GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/PYTHON/Leccion04/BD
