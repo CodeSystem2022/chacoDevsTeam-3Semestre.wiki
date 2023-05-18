@@ -11,7 +11,7 @@
 ### 3. [Ejercicios tercera semana-Funciones](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/JAVASCRIPT-Ejercicio-3-semana-FUNCIONES.)
 ### 4. [Ejercicios cuarta semana-Objetos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/JAVASCRIPT-Ejercicio-4-semana-OBJETOS.)
 ### 5. [Ejercicios quinta semana-Objetos 2](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Clase-5-Objetos-Parte-2)
-### 5. [Ejercicios sexta semana-Clases]
+### 5. Ejercicios sexta semana-Clases
 
 ## **JAVA**
 
