@@ -48,10 +48,15 @@ class Persona{
 }
 
 let persona1 =new Persona('Martin', 'Perez');
+
 console.log(persona1.apellido);
+
 console.log(persona1);
+
 let persona2 =new Persona('Martin', 'Perez');
+
 console.log(persona2.apellido)
+
 console.log(persona2);
 
 
@@ -81,19 +86,26 @@ En resumen, el código define una clase "Empleado" que hereda de la clase "Perso
 # `Codigo:`
 ##
 class Empleado extends Persona{
+
     constructor(nombre, apellido, departamento){
         super(nombre, apellido)
         this._departamento = departamento;
     }
+
     get departamento(){
         return this._departamento;
     }
+
     set departamento(departamento){
         this._departamento = departamento;
     }
+
 }
+
 let empleado1 = new Empleado('Maria', 'Gimenez','Sistemas');
+
 console.log(empleado1);
+
 console.log(empleado1.nombre);
 
 # Juan Carlos Gutierrez - Constructores de objetos y Agregar metodos al constructor 
@@ -125,20 +137,31 @@ En resumen, el código crea objetos de tipo persona utilizando el constructor "P
 
 # `Codigo:` 
 ##
+
+
 function Persona3(nombre, apellido, email){
     this.nombre = nombre;
     this.apellido = apellido;
     this.email = email;
+
     this.nombreCompleto = function(){
         return this.nombre + " " + this.apellido;
 }
+
 }
+
 let padre =new Persona3('Leo', 'Lopes','lopezl@gmail.com');
+
 padre.nombre ='Luis'; 
+
 console.log(padre);
+
 console.log(padre.nombreCompleto()); 
+
 let madre = new Persona3('Laura','contrera','contrera@gmail.com');
+
 console.log(madre);
+
 console.log(madre.nombreCompleto());
 
 
