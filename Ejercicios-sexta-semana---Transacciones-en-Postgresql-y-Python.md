@@ -66,7 +66,7 @@ en Python utiliza la biblioteca `psycopg2` para conectarse a una base de datos P
    ```
    Si no se produce ninguna excepción, se imprime este mensaje para indicar que la transacción se complet
 
-# Gimenez Tatiana Rios - `Manejo de Transacciones con Varias sentencias `
+# Giménez Ríos Tatiana - `Manejo de Transacciones con Varias sentencias `
 ##
 Este código muestra un ejemplo de cómo interactuar con una base de datos PostgreSQL utilizando el módulo psycopg2 en Python. paso a paso lo que hace cada parte del código:
 
