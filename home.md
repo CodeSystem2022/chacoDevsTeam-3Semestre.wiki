@@ -12,6 +12,7 @@
 ### 4. [Ejercicios cuarta semana-Objetos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/JAVASCRIPT-Ejercicio-4-semana-OBJETOS.)
 ### 5. [Ejercicios quinta semana-Objetos 2](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Clase-5-Objetos-Parte-2)
 ### 6. [Ejercicios sexta semana-Clases](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-Sexta-semana-clases)
+### 7. Ejercicios septima semana-Clases segunda parte
 
 ## **JAVA**
 
@@ -20,6 +21,7 @@
 ### 3. [Ejercicios tercera semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-tercera-semana---forEach,-Autoboxing,-Unboxing,-Modificadores-de-acceso)
 ### 4. [Ejercicios cuarta semana Sobreescritura, Polimorfismo y instanceof.](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-cuarta-semana-Sobreescritura,-Polimorfismo-y-instanceof.)
 ### 5. [Ejercicios quinta semana Conversión de objetos, Downcasting, Upcasting, hashcode, equals, abstracción](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Conversi%C3%B3n-de-objetos,-Downcasting,-Upcasting,-hashcode,-equals,-abstracci%C3%B3n)
+### 6. Ejercicios sexta semana interfaces.
 
 ## **PYTHON**
 
@@ -29,3 +31,4 @@
 ### 4. [Ejercicios cuarta semana-Postgresql y Python](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Postgresql-y-Python)
 ### 5. [Ejercicios quinta semana Registros con Postgresql y Python](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Manejo-de-Registros-con-Postgresql-y-Python)
 ### 6. [Ejercicios sexta semana transacciones en postgress y python](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-sexta-semana---Transacciones-en-Postgresql-y-Python)
+### 7. Ejercicios sexta semana Capa de datos: Logging y PostgreSQL Parte 1
