@@ -14,6 +14,7 @@
 ### 6. [Ejercicios sexta semana-Clases](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-Sexta-semana-clases)
 ### 7. Ejercicios septima semana-Clases segunda parte
 ### 8. [Ejercicios octava semana-Static](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-octava-semana-Static)
+### 9. Ejercicios novena semana-Herencia
 
 ## **JAVA**
 
@@ -35,3 +36,4 @@
 ### 6. [Ejercicios sexta semana-transacciones en postgress y python](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-sexta-semana---Transacciones-en-Postgresql-y-Python)
 ### 7. Ejercicios septima semana-Capa de datos: Logging y PostgreSQL Parte 1
 ### 8. [Ejercicios octava semana-Capa de Datos: Logging y Postgresql Parte 2](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-octava-semana-Capa-de-Datos:-Logging-y-Postgresql-Parte-2)
+### 9. Ejercicios octava semana - Capa de Datos Parte 3
