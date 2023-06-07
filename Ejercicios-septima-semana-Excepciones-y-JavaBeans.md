@@ -2,7 +2,7 @@
     <img width="33%" src="https://user-images.githubusercontent.com/70241433/232640719-3eabe899-465b-499a-ab27-4833f1eacec7.png"> 
 </p>
 
-# Participantes: `Renzo Espinola`, `Alejo Gutierrez`, `Juan Valladares`, `Borda Matias`, `Nicolas Balbuena`
+# Participantes: `Juana Natalia, Gutierrez`, `Tatiana Tamara, Giménez Ríos`,`Renzo Espinola`, `Alejo Gutierrez`, `Juan Valladares`, `Matias, Ivan`, `Nicolas Balbuena`.
 
 ## `Explicacion - Aritmética: `
 Este código es una clase llamada "Aritmetica" que se encuentra dentro del paquete "aritmetica". Esta clase tiene un método estático llamado "division" que recibe dos parámetros de tipo entero: "numerador" y "denominador". El propósito de este método es realizar la división del numerador entre el denominador.
