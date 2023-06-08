@@ -38,17 +38,17 @@ public class ImplementacionMySql implements IAccesoDatos{
 
     @Override
     public void listar() {
-        System.out.println("Insertar desde MySql");
+        System.out.println("listar desde MySql");
     }
 
     @Override
     public void actualizar() {
-        System.out.println("Insertar desde MySql");
+        System.out.println("actualizar desde MySql");
     }
 
     @Override
     public void eliminar() {
-        System.out.println("Insertar desde MySql");
+        System.out.println("eliminar desde MySql");
     }
 }
 ```
