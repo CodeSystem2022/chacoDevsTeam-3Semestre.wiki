@@ -46,6 +46,52 @@ Ten en cuenta que la documentación proporcionada asume la existencia de una ins
     for persona in personas:
         log.debug(persona)
 
+#### ClassMethod: insertar
+
+En esta documentación, se especifica que el método insertar es un método de clase que inserta un objeto Persona en una base de datos utilizando una conexión y un cursor obtenidos de la clase Conexion.
+
+El método toma un argumento persona que representa el objeto Persona que se va a insertar en la base de datos.
+
+Dentro del método, se utiliza una sentencia with para obtener una conexión a la base de datos utilizando el método obtenerConexion() de la clase Conexion. Luego, se utiliza otra sentencia with para obtener un cursor utilizando el método obtenerCursor().
+
+Se crea una tupla llamada valores que contiene los atributos nombre, apellido y email del objeto persona.
+
+Después, se ejecuta la sentencia cursor.execute(cls._INSERTAR, valores) para ejecutar la consulta de inserción utilizando el atributo _INSERTAR de la clase actual (cls) y los valores de valores.
+
+A continuación, se registra información de depuración (debug) utilizando el objeto log, indicando que se ha insertado la persona.
+
+Finalmente, se retorna el número de filas afectadas por la inserción utilizando cursor.rowcount.
+
+Recuerda que esta documentación asume la existencia de una definición adecuada para la clase Persona, la clase Conexion y el objeto log.
+
+#### Codigo:
+
+    @classmethod
+    def insertar(cls, persona):
+        with Conexion.obtenerConexion():
+            with Conexion.obtenerCursor() as cursor:
+                valores = (persona.nombre, persona.apellido, persona.email)
+                cursor.execute(cls._INSERTAR, valores)
+                log.debug(f'Persona Insertada: {persona}')
+                return cursor.rowcount
+
+#### Prueba:
+
+Este código verifica si el archivo actual es el archivo principal que se está ejecutando. Si es así, ejecuta el bloque de código dentro del condicional if.
+
+El código realiza las siguientes acciones:
+
+Crea un objeto Persona llamado persona1 con nombre, apellido y email especificados.
+Llama al método insertar() de la clase PersonaDAO pasando persona1 como argumento para insertar el objeto persona1 en la base de datos.
+Registra información de depuración (debug) utilizando el objeto log, indicando el número de personas insertadas en la base de datos.
+
+#### Codigo:
+
+if __name__ == '__main__':
+    # Insertar un registro
+    persona1 = Persona(nombre='Omero', apellido='Ramos', email='omeror@gmail.com')
+    personas_insertadas = PersonaDAO.insertar(persona1)
+    log.debug(f'Personas Insertadas: {personas_insertadas}')
 
 
 
