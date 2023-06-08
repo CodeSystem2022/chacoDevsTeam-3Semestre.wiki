@@ -4,7 +4,8 @@
 
 # Capa de Datos Parte 3
 ## Gutierrez, Agustin Rene
-### ClassMethod: seleccionar
+### Clase: persona_dao.py
+#### ClassMethod: seleccionar
 
 En esta documentación, se especifica que el método seleccionar es un método de clase que realiza una selección de registros utilizando una conexión y un cursor obtenidos de la clase Conexion. Luego, el método ejecuta una consulta utilizando el atributo _SELECCIONAR de la clase actual (cls) y recupera todos los registros utilizando el método fetchall() del cursor.
 
@@ -16,28 +17,34 @@ Recuerda que esta documentación asume que hay definiciones adecuadas para la cl
 
 #### Codigo:
 
- @classmethod 
-
+    @classmethod 
     def seleccionar(cls):
-
         with Conexion.obtenerConexion():
-
            with Conexion.obtenerCursor() as cursor:
+               cursor.execute(cls._SELECCIONAR)
+               registros = cursor.fetchall()
+               personas = []  # creamos una lista
+               for registro in registros:
+                   persona = Persona(registro[0], registro[1], registro[2], registro[3])
+                   personas.append(persona)
+               return personas
+#### Prueba:
+Este código verifica si el archivo actual es el archivo principal que se está ejecutando. Si es así, ejecuta el bloque de código dentro del condicional if.
 
-                cursor.execute(cls._SELECCIONAR)
+El código realiza las siguientes acciones:
 
-                registros = cursor.fetchall()
+Llama al método seleccionar() de la clase PersonaDAO para obtener una lista de objetos Persona.
+Itera sobre la lista de personas.
+Para cada persona en la lista, registra la información de depuración (debug) de la persona utilizando el objeto log.
+Ten en cuenta que la documentación proporcionada asume la existencia de una instancia del objeto log y una implementación adecuada de las clases PersonaDAO y Persona en el código o en otros archivos. Asegúrate de proporcionar definiciones y detalles adicionales en tu código para una documentación más completa y precisa.
 
-                personas = []  # creamos una lista
+#### Codigo:
 
-                for registro in registros:
-
-                    persona = Persona(registro[0], registro[1], registro[2], registro[3])
-
-                    personas.append(persona)
-
-                return personas
-
+    if __name__ == '__main__':
+    # Seleccionar objetos
+    personas = PersonaDAO.seleccionar()
+    for persona in personas:
+        log.debug(persona)
 
 
 
