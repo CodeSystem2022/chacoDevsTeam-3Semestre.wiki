@@ -104,7 +104,7 @@ Cada método en la clase `ImplementacionOracle` anula el método correspondiente
 En resumen, la clase `ImplementacionOracle` proporciona una implementación concreta de los método abstractos definidos en la interfaz `IAccesoDatos`. En este caso, la implementación simplemente imprime un mensaje en la consola, pero en una implementación real, estos métodos podrían interactuar con una base de datos Oracle para realizar operaciones de acceso a datos.
 
 ***
-# **Espínola, Renzo**
+# **Espínola, Renzo:**
 * ## `public class TestInterfaces`
 
 El código proporcionado pertenece al paquete "test" y contiene una clase llamada`TestInterface` que tiene un método `main` que utiliza dos implementaciones diferentes de la interfaz `IAccesoDatos`. La interfaz `IAccesoDatos` es una interfaz que tiene un método llamado "listar". Las dos implementaciones de la interfaz son `ImplementacionMySql` e `ImplementacionOracle`, que se importan desde los paquetes "accesodatos".
