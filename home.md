@@ -23,7 +23,7 @@
 ### 3. [Ejercicios tercera semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-tercera-semana---forEach,-Autoboxing,-Unboxing,-Modificadores-de-acceso)
 ### 4. [Ejercicios cuarta semana-Sobreescritura, Polimorfismo y instanceof.](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-cuarta-semana-Sobreescritura,-Polimorfismo-y-instanceof.)
 ### 5. [Ejercicios quinta semana-Conversión de objetos, Downcasting, Upcasting, hashcode, equals, abstracción](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Conversi%C3%B3n-de-objetos,-Downcasting,-Upcasting,-hashcode,-equals,-abstracci%C3%B3n)
-### 6. Ejercicios sexta semana-interfaces.
+### 6. [Ejercicios sexta semana-interfaces.](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-sexta-semana-interfaces.)
 ### 7. [Ejercicios séptima semana-Excepciones y JavaBeans](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-septima-semana-Excepciones-y-JavaBeans)
 
 ## **PYTHON**
