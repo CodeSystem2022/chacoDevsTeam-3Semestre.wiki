@@ -82,3 +82,4 @@ console.log(persona1.toString());
 12.	Se crea una instancia de la función Persona3 con los valores 'Leo', 'Lopes' y 'lopezl@gmail.com' para los parámetros nombre, apellido y email, respectivamente. Se modifica la propiedad nombre y se imprime el objeto completo. Se llama al método nombreCompleto(). Se crea otra instancia de la función Persona3 con los valores 'Laura', 'contrera' y 'contrera@gmail.com' para los parámetros nombre, apellido y email, respectivamente. Se imprime el objeto completo y se llama al método nombreCompleto().
 13.	Se llama al método toString() de una instancia de la clase Empleado y se imprime el resultado. Se llama al método toString() de una instancia de la clase Persona y se imprime el resultado.
 
+[Github URL: https://github.com/CodeSystem2022](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/blob/84341332593cd70fe267e8b590bc74bb1051ad4e/JAVASCRIPT/TSLeccion05/05-03-clases.js)
