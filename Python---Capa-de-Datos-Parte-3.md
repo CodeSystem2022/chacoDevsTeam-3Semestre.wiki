@@ -87,11 +87,12 @@ Registra información de depuración (debug) utilizando el objeto log, indicando
 
 #### Codigo:
 
-if __name__ == '__main__':
+    if __name__ == '__main__':
     # Insertar un registro
-    persona1 = Persona(nombre='Omero', apellido='Ramos', email='omeror@gmail.com')
-    personas_insertadas = PersonaDAO.insertar(persona1)
-    log.debug(f'Personas Insertadas: {personas_insertadas}')
+       persona1 = Persona(nombre='Omero', apellido='Ramos', email='omeror@gmail.com')
+       personas_insertadas = PersonaDAO.insertar(persona1)
+       log.debug(f'Personas Insertadas: {personas_insertadas}')
+
 
 
 
