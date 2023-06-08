@@ -2,8 +2,70 @@
     <img width="33%" src="https://user-images.githubusercontent.com/70241433/232641212-badd6137-4ffe-4135-8e15-f29a619b83db.png"> 
 </p>
 
+* participantes: Tatiana Ríos, Espínola Renzo, Nicolas Balbuena, Juan Valladares
 # Documentación
 El código proporcionado es una implementación en JavaScript de una clase Persona y una subclase Empleado. La clase Persona tiene dos propiedades: nombre y apellido, y un método nombreCompleto() que devuelve el nombre completo de la persona. La subclase Empleado hereda de la clase Persona y agrega una propiedad departamento y un método nombreCompleto() que devuelve el nombre completo del empleado seguido del departamento. También hay una función Persona3 que crea objetos de persona con propiedades nombre, apellido y email, y un método nombreCompleto() que devuelve el nombre completo de la persona.El código crea instancias de las clases Persona y Empleado y llama a sus métodos y propiedades. También hay una instancia de la función Persona3 que crea un objeto de persona y llama a su método nombreCompleto().
+
+```javascript
+class Persona{
+    constructor(nombre, apellido){
+        this.nombre = nombre;
+        this.apellido = apellido;
+    }
+
+    get nombre(){
+        return this._nombre;
+    }
+    set nombre(nombre){
+        this._nombre = nombre;
+    }
+    get apellido(){
+        return this._apellido;
+    }
+    set apellido(apellido){
+        this._apellido = apellido;
+    }
+    nombreCompleto(){
+        return this._nombre+' '+this._apellido;
+    }
+    //Sobrescribiendo el metodo de la clase padre (Object)
+    toString(){ //Regresa un String
+       //Se aplica polimorfismo que significa  = multiples formas en tiempo de ejecucion
+       //El metodo que se ejecuta depende si es una refe rencia de tipo padre o hija
+        return this.nombreCompleto();
+    }
+}
+
+class Empleado extends Persona{//clase hija
+    constructor(nombre, apellido, departamento){
+        super(nombre, apellido)
+        this._departamento = departamento;
+    }
+    get departamento(){
+        return this._departamento;
+    }
+    set departamento(departamento){
+        this._departamento = departamento;
+    }
+    
+    nombreCompleto(){
+        return super.nombreCompleto()+', '+this._departamento;
+    }
+}
+
+let padre =new Persona3('Leo', 'Lopes','lopezl@gmail.com');
+padre.nombre ='Luis'; //MODIFICAMOS EL NOMBRE
+console.log(padre);
+console.log(padre.nombreCompleto()); //UTILIZAMOS LA FUNCION
+let madre = new Persona3('Laura','contrera','contrera@gmail.com');
+console.log(madre);
+console.log(madre.nombreCompleto());
+
+//Object. prototype.toString Esta es la manera de acceder a atributos y métodos de manera dinámica
+console.log(empleado1.toString());
+
+console.log(persona1.toString());
+```
 
 # Paso a paso
 1.	Se define la clase Persona con un constructor que toma dos parámetros: nombre y apellido. Dentro del constructor, se asignan los valores de nombre y apellido a las propiedades _nombre y _apellido, respectivamente.
