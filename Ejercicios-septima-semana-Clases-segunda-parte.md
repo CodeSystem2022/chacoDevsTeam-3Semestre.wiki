@@ -2,7 +2,7 @@
     <img width="33%" src="https://user-images.githubusercontent.com/70241433/232641212-badd6137-4ffe-4135-8e15-f29a619b83db.png"> 
 </p>
 
-* participantes: Tatiana Ríos, Espínola Renzo, Nicolas Balbuena, Juan Valladares
+# **Participantes: Tatiana Giménez Ríos, Espínola Renzo, Nicolas Balbuena, Juan Valladares.**
 # Documentación
 El código proporcionado es una implementación en JavaScript de una clase Persona y una subclase Empleado. La clase Persona tiene dos propiedades: nombre y apellido, y un método nombreCompleto() que devuelve el nombre completo de la persona. La subclase Empleado hereda de la clase Persona y agrega una propiedad departamento y un método nombreCompleto() que devuelve el nombre completo del empleado seguido del departamento. También hay una función Persona3 que crea objetos de persona con propiedades nombre, apellido y email, y un método nombreCompleto() que devuelve el nombre completo de la persona.El código crea instancias de las clases Persona y Empleado y llama a sus métodos y propiedades. También hay una instancia de la función Persona3 que crea un objeto de persona y llama a su método nombreCompleto().
 
