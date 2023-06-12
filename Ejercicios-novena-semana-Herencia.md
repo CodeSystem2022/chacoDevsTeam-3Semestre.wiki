@@ -83,7 +83,7 @@ En resumen, la clase Empleado extiende la clase Persona e introduce propiedades 
 
 ## **PruebaPersona.js**
 
-### Autor: Gutierrez, Juan - Ivan, Matias
+### Autor: Gutierrez, Juan (Commit N° 53fae29b98535837d336c1352c29b888aac7e009- Pull Request #342) - Ivan, Matias (Commit N° 6b8aa373d93b126d1099a3ef72a4418f3fa08ab3 - Pull Request #343)
 
 ### Fix: se realizo una correccion por el scrum master sobre la ubicacion del archivo PruebaPersona.js
 
