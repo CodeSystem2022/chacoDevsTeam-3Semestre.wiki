@@ -4,10 +4,10 @@
 
 
 
-# Tatiana Tamara, Giménez Rios - Video 1 y 2
+# Tatiana Tamara, Giménez Rios 
 ###
 
-Explicando Paso a Paso Video 1
+
 
 1. Se define un método estático llamado "saludar". Este método no recibe ningún parámetro. Al ser estático, pertenece a la clase Persona y no a las instancias individuales de la clase. El método simplemente imprime en la consola el mensaje "Saludos desde este método static".
 
