@@ -44,8 +44,6 @@ En resumen, este código define dos métodos estáticos en la clase Persona, que
     console.log(persona2.apellido)
     console.log(persona2);
 
-Explicando Paso a Paso Video 2
-
 
 1. Se llama al método estático "saludar" de la clase "Empleado" utilizando la sintaxis "Empleado.saludar()". Esto imprimirá en la consola el mensaje "Saludos desde este método static" que se define en el método estático "saludar".
 
@@ -112,7 +110,7 @@ En resumen, estas líneas de código imprimen en la consola los valores actuales
     console.log(Persona.contadorPersona);
     console.log(Empleado.contadorPersona);
 
-# Gutiérrez, René Agustín - Video 4
+# Gutiérrez, René Agustín
 ###
 
 Explicando el Paso a Paso:
@@ -156,7 +154,7 @@ En resumen, estas líneas de código intentan mostrar en la consola los valores 
     console.log(empleado1.email);
     console.log(Persona.email); No se puede acceder desde la clase
 
-# Espinola, Renzo Oscar - Video 5 y 6
+# Espinola, Renzo Oscar
 ###
 
 Aquí está la explicación paso a paso del código:
@@ -197,7 +195,7 @@ Aquí está la explicación paso a paso del código:
       console.log(persona3.toString())
       console.log(Persona.contadorPersona);
 
-# Balbuena, Fernando Nicolas - Video 7
+# Balbuena, Fernando Nicolas 
 ###
 
 Explicación paso a paso del código:
@@ -240,4 +238,4 @@ En resumen, este código define un método estático "MAX_OBJ" en la clase "Pers
       console.log(Persona.MAX_OBJ); //No se puede modificar
 
 #
- URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVASCRIPT/TSLeccion05
+GIT URL: https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/tree/main/JAVASCRIPT/TSLeccion05
