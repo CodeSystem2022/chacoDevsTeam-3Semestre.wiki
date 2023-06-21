@@ -28,6 +28,7 @@
 ### 7. [Ejercicios séptima semana-Excepciones y JavaBeans](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-septima-semana-Excepciones-y-JavaBeans)
 ### 8. [Ejercicios octava semana-Proyecto: CalculadoraUTN](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-octava-semana-Proyecto:-CalculadoraUTN)
 ### 9. [Ejercicios decimo primera semana-Proyecto: Listar Personas]
+### 12. [Ejercicios Doceava semana-MySqL]
 
 ## **PYTHON**
 
