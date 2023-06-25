@@ -15,7 +15,7 @@
 ### 7. [Ejercicios septima semana-Clases segunda parte](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-septima-semana-Clases-segunda-parte)
 ### 8. [Ejercicios octava semana-Static](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-octava-semana-Static)
 ### 9. [Ejercicios novena semana-Herencia](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-novena-semana-Herencia)
-### 10. [Ejercicios decimo primera semana- Proyecto Ventas]
+### 10. [Ejercicios decimo primera semana- Proyecto Ventas](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-d%C3%A9cima-primera-semana---Clases-tercera-parte)
 
 ## **JAVA**
 
