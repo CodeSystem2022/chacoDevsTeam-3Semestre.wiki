@@ -10,19 +10,19 @@
 ### 2. [Ejercicios segunda semana-Arreglos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Segunda-semana-JAVASCRIPT-Arreglos)
 ### 3. [Ejercicios tercera semana-Funciones](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/JAVASCRIPT-Ejercicio-3-semana-FUNCIONES.)
 ### 4. [Ejercicios cuarta semana-Objetos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/JAVASCRIPT-Ejercicio-4-semana-OBJETOS.)
-### 5. Ejercicios quinta semana-No hubo desarrollo. 
+### 5. Quinta semana-No hubo desarrollo. 
 ### 6. [Ejercicios sexta semana-Objetos 2](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Clase-5-Objetos-Parte-2)
 ### 7. [Ejercicios séptima semana-Clases y Herencias](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-Sexta-semana-clases)
 ### 8. [Ejercicios octava semana-Clases segunda parte](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-septima-semana-Clases-segunda-parte)
 ### 9. [Ejercicios novena semana-Static](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-octava-semana-Static)
 ### 10. [Ejercicios decima semana-Herencia](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-novena-semana-Herencia)
 ### 11. [Ejercicios decimo primera semana- Proyecto Ventas](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-d%C3%A9cima-primera-semana---Clases-tercera-parte)
-### 12. Ejercicios décimo segunda semana-No hubo desarrollo.
+### 12. Décimo segunda semana-No hubo desarrollo.
 
 ## **JAVA**
 
 ### 1. [Ejercicios primera semana-Proyecto PC-MUNDO](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-JAVA-Proyecto-PCMUNDO)
-### 2. [Ejercicios segunda semana-No hubo desarrollo.]
+### 2. Segunda semana-No hubo desarrollo.
 ### 3. [Ejercicios tercera semana-Bloque y muchos más](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-segunda-semana---Bloques-y-muchos-m%C3%A1s.)
 ### 4. [Ejercicios cuarta semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-tercera-semana---forEach,-Autoboxing,-Unboxing,-Modificadores-de-acceso)
 ### 5. [Ejercicios quinta semana-Sobreescritura, Polimorfismo y instanceof.](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-cuarta-semana-Sobreescritura,-Polimorfismo-y-instanceof.)
