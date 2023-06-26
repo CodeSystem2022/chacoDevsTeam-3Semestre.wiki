@@ -31,7 +31,7 @@
 ### 8. [Ejercicios octava semana-interfaces.](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-sexta-semana-interfaces.)
 ### 9. [Ejercicios novena semana-Excepciones y JavaBeans](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-septima-semana-Excepciones-y-JavaBeans)
 ### 10. [Ejercicios decima semana-Proyecto: CalculadoraUTN](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-octava-semana-Proyecto:-CalculadoraUTN)
-### 11. [Ejercicios decimo primera semana-Proyecto: Listar Personas]
+### 11. [Ejercicios decimo primera semana-Proyecto: Listar Personas]()
 ### 12. [Ejercicios decimo segunda semana-Proyectos: Estudiantes parte 1](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-Semana-12---Estudiantes-Parte-1)
 
 ## **PYTHON**
