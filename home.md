@@ -10,14 +10,14 @@
 ### 2. [Ejercicios segunda semana-Arreglos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Segunda-semana-JAVASCRIPT-Arreglos)
 ### 3. [Ejercicios tercera semana-Funciones](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/JAVASCRIPT-Ejercicio-3-semana-FUNCIONES.)
 ### 4. [Ejercicios cuarta semana-Objetos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/JAVASCRIPT-Ejercicio-4-semana-OBJETOS.)
-### 5. Ejercicios quinta semana-No hubo código
+### 5. Ejercicios quinta semana-No hubo desarrollo. 
 ### 6. [Ejercicios sexta semana-Objetos 2](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Clase-5-Objetos-Parte-2)
 ### 7. [Ejercicios séptima semana-Clases y Herencias](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-Sexta-semana-clases)
 ### 8. [Ejercicios octava semana-Clases segunda parte](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-septima-semana-Clases-segunda-parte)
 ### 9. [Ejercicios novena semana-Static](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-octava-semana-Static)
 ### 10. [Ejercicios decima semana-Herencia](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-novena-semana-Herencia)
 ### 11. [Ejercicios decimo primera semana- Proyecto Ventas](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-d%C3%A9cima-primera-semana---Clases-tercera-parte)
-### 12.  Ejercicios decimo segunda semana- No hubo código
+### 12.  Ejercicios decimo segunda semana- No hubo desarrollo.
 
 ## **JAVA**
 
