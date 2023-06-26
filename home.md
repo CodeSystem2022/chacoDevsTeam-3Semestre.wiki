@@ -22,15 +22,17 @@
 ## **JAVA**
 
 ### 1. [Ejercicios primera semana-Proyecto PC-MUNDO](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-JAVA-Proyecto-PCMUNDO)
-### 2. [Ejercicios segunda semana-Bloque y muchos más](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-segunda-semana---Bloques-y-muchos-m%C3%A1s.)
-### 3. [Ejercicios tercera semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-tercera-semana---forEach,-Autoboxing,-Unboxing,-Modificadores-de-acceso)
-### 4. [Ejercicios cuarta semana-Sobreescritura, Polimorfismo y instanceof.](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-cuarta-semana-Sobreescritura,-Polimorfismo-y-instanceof.)
-### 5. [Ejercicios quinta semana-Conversión de objetos, Downcasting, Upcasting, hashcode, equals, abstracción](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Conversi%C3%B3n-de-objetos,-Downcasting,-Upcasting,-hashcode,-equals,-abstracci%C3%B3n)
-### 6. [Ejercicios sexta semana-interfaces.](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-sexta-semana-interfaces.)
-### 7. [Ejercicios séptima semana-Excepciones y JavaBeans](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-septima-semana-Excepciones-y-JavaBeans)
-### 8. [Ejercicios octava semana-Proyecto: CalculadoraUTN](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-octava-semana-Proyecto:-CalculadoraUTN)
-### 9. [Ejercicios decimo primera semana-Proyecto: Listar Personas]
-### 11. [Ejercicios decimo segunda semana-MySqL](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-Semana-12---Estudiantes-Parte-1)
+### 2. [Ejercicios segunda semana-No hubo desarrollo.]
+### 3. [Ejercicios tercera semana-Bloque y muchos más](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-segunda-semana---Bloques-y-muchos-m%C3%A1s.)
+### 4. [Ejercicios cuarta semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-tercera-semana---forEach,-Autoboxing,-Unboxing,-Modificadores-de-acceso)
+### 5. [Ejercicios quinta semana-Sobreescritura, Polimorfismo y instanceof.](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-cuarta-semana-Sobreescritura,-Polimorfismo-y-instanceof.)
+### 6. [Ejercicios sexta semana-Conversión de objetos, Downcasting, Upcasting, hashcode, equals, abstracción](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Conversi%C3%B3n-de-objetos,-Downcasting,-Upcasting,-hashcode,-equals,-abstracci%C3%B3n)
+### 7. Séptima semana-Docker.
+### 8. [Ejercicios octava semana-interfaces.](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-sexta-semana-interfaces.)
+### 9. [Ejercicios novena semana-Excepciones y JavaBeans](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-septima-semana-Excepciones-y-JavaBeans)
+### 10. [Ejercicios decima semana-Proyecto: CalculadoraUTN](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-octava-semana-Proyecto:-CalculadoraUTN)
+### 11. [Ejercicios decimo primera semana-Proyecto: Listar Personas]
+### 12. [Ejercicios decimo segunda semana-Proyectos: Estudiantes parte 1](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-Semana-12---Estudiantes-Parte-1)
 
 ## **PYTHON**
 
@@ -38,9 +40,11 @@
 ### 2. [Ejercicios segunda semana-Manejo de Archivos](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/PYTHON-Segunda-Semana-Manejo-Archivos)
 ### 3. [Ejercicios tercera semana-Proyecto catalogo pelicula](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/PROYECTO:-CAT%C3%81LOGO-PEL%C3%8DCULAS)
 ### 4. [Ejercicios cuarta semana-Postgresql y Python](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Postgresql-y-Python)
-### 5. [Ejercicios quinta semana-Registros con Postgresql y Python](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Manejo-de-Registros-con-Postgresql-y-Python)
-### 6. [Ejercicios sexta semana-transacciones en postgress y python](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-sexta-semana---Transacciones-en-Postgresql-y-Python)
-### 7. [Ejercicios septima semana-Capa de datos: Logging y PostgreSQL Parte 1](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-septima-semana-Capa-de-datos:-Logging-y-PostgreSQL-Parte-1)
-### 8. [Ejercicios octava semana-Capa de Datos: Logging y Postgresql Parte 2](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-octava-semana-Capa-de-Datos:-Logging-y-Postgresql-Parte-2)
-### 9. [Ejercicios novena semana - Capa de Datos Parte 3](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Python---Capa-de-Datos-Parte-3)
-### 10. [Ejercicios decimo primera semana - Pool de conexiones con Python y Postgresql](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-decima-primera-semana-Python)
+### 5. Quinta semana-No hubo desarrollo.
+### 6. [Ejercicios sexta semana-Registros con Postgresql y Python](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Manejo-de-Registros-con-Postgresql-y-Python)
+### 7. [Ejercicios séptima semana-transacciones en postgress y python](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-sexta-semana---Transacciones-en-Postgresql-y-Python)
+### 8. [Ejercicios octava semana-Capa de datos: Logging y PostgreSQL Parte 1](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-septima-semana-Capa-de-datos:-Logging-y-PostgreSQL-Parte-1)
+### 9. [Ejercicios novena semana-Capa de Datos: Logging y Postgresql Parte 2](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-octava-semana-Capa-de-Datos:-Logging-y-Postgresql-Parte-2)
+### 10. [Ejercicios décima semana - Capa de Datos Parte 3](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Python---Capa-de-Datos-Parte-3)
+### 11. [Ejercicios decimo primera semana - Pool de conexiones con Python y Postgresql](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-decima-primera-semana-Python)
+### 12. Décimo segunda-No hubo desarrollo.
