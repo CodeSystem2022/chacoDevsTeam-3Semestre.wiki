@@ -18,6 +18,7 @@
 ### 10. [Ejercicios decima semana-Herencia](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-novena-semana-Herencia)
 ### 11. [Ejercicios decimo primera semana- Proyecto Ventas](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-d%C3%A9cima-primera-semana---Clases-tercera-parte)
 ### 12. Décimo segunda semana-No hubo desarrollo.
+### 13. Décimo tercera semana-No hubo desarrollo.
 
 ## **JAVA**
 
@@ -33,6 +34,7 @@
 ### 10. [Ejercicios decima semana-Proyecto: CalculadoraUTN](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-octava-semana-Proyecto:-CalculadoraUTN)
 ### 11. [Ejercicios decimo primera semana-Proyecto: Listar Personas]()
 ### 12. [Ejercicios decimo segunda semana-Proyectos: Estudiantes parte 1](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-Semana-12---Estudiantes-Parte-1)
+### 13. 
 
 ## **PYTHON**
 
@@ -48,3 +50,4 @@
 ### 10. [Ejercicios décima semana - Capa de Datos Parte 3](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Python---Capa-de-Datos-Parte-3)
 ### 11. [Ejercicios decimo primera semana - Pool de conexiones con Python y Postgresql](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-decima-primera-semana-Python)
 ### 12. Décimo segunda-No hubo desarrollo.
+### 13. [Ejercicios décimo tercera semana - Pool de conexiones con Python y Postgresql Parte 2]()
